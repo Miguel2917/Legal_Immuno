@@ -4,7 +4,7 @@ window.LEGAL_I18N.en = {
   title: "Privacy Policy — Immuno Frontline",
   html: `
     <h1>Immuno Frontline Privacy Policy</h1>
-    <p class="meta">Last updated: November 26, 2026</p>
+    <p class="meta">Last updated: December 1, 2026</p>
 
     <p>This policy explains what information <strong>Immuno Frontline</strong> (the "Game"), an educational tower defense game about the immune system for Android published by <strong>DonP</strong> ("we", "us"), uses. The Game is designed for all ages and may be played by minors, so we built it to collect as little data as possible.</p>
 
@@ -86,6 +86,10 @@ window.LEGAL_I18N.en = {
           <td>Allow signing in to your anonymous account from another phone (section 5.1).</td>
         </tr>
         <tr>
+          <td>Only if you connect to Google Play Games (adults 18+): your Google Play Games player ID</td>
+          <td>Use the same Game account on all your devices signed in to that Google account (section 8).</td>
+        </tr>
+        <tr>
           <td>Integrity verdict for the ranking submission (accepted or rejected), without the certificate</td>
           <td>Prevent scores from modified copies of the Game or tampered phones from being published.</td>
         </tr>
@@ -120,8 +124,9 @@ window.LEGAL_I18N.en = {
     <h2>8. Google Play Games (adults 18+ only)</h2>
     <p>If the age screen confirms you are certainly over 18, the Game offers to connect to <strong>Google Play Games</strong> from Settings. For minors and anyone who did not share their age, the Game does not even enable this service. If you connect:</p>
     <ul>
-      <li>achievements you earn are also recorded on your Google Play Games profile; and</li>
-      <li>your progress backup is stored in "Saved Games" on your Google account instead of the Game server (the Game server is still used for the endless mode leaderboard and result validation).</li>
+      <li>achievements you earn are also recorded on your Google Play Games profile;</li>
+      <li>your progress backup is stored in "Saved Games" on your Google account instead of the Game server (the Game server is still used for the endless mode leaderboard and result validation); and</li>
+      <li>your anonymous Game server account is linked to your Google Play Games player ID, so all your devices with that Google account use the same Game account (a single leaderboard position and the same purchases). If another of your devices already had its own anonymous account, that account and its server data are deleted automatically when it joins; your progress is kept in "Saved Games".</li>
     </ul>
     <p>Google handles that data under your gamer profile and its own privacy policy. The Game does not read your Google email or contacts.</p>
 
@@ -201,7 +206,7 @@ window.LEGAL_I18N.pt = {
   title: "Política de Privacidade — Immuno Frontline",
   html: `
     <h1>Política de Privacidade de Immuno Frontline</h1>
-    <p class="meta">Última atualização: 26 de novembro de 2026</p>
+    <p class="meta">Última atualização: 1 de dezembro de 2026</p>
 
     <p>Esta política explica quais informações o <strong>Immuno Frontline</strong> (o "Jogo"), um jogo educativo de defesa de torres sobre o sistema imunológico para Android, publicado por <strong>DonP</strong> (doravante, "nós"), utiliza. O Jogo foi pensado para todas as idades e pode ser usado por menores, por isso o projetamos para coletar o mínimo possível.</p>
 
@@ -283,6 +288,10 @@ window.LEGAL_I18N.pt = {
           <td>Permitir entrar na sua conta anônima a partir de outro telefone (seção 5.1).</td>
         </tr>
         <tr>
+          <td>Somente se você se conectar ao Google Play Games (maiores de 18): seu identificador de jogador do Google Play Games</td>
+          <td>Usar a mesma conta do Jogo em todos os seus dispositivos conectados a essa conta do Google (seção 8).</td>
+        </tr>
+        <tr>
           <td>Veredicto de integridade do envio ao ranking (aceito ou rejeitado), sem o certificado</td>
           <td>Impedir a publicação de pontuações de cópias modificadas do Jogo ou de celulares adulterados.</td>
         </tr>
@@ -317,8 +326,9 @@ window.LEGAL_I18N.pt = {
     <h2>8. Google Play Games (apenas maiores de 18)</h2>
     <p>Se a tela de idade indicar com segurança que você tem mais de 18 anos, o Jogo oferece a opção de conectar-se ao <strong>Google Play Games</strong> em Ajustes. Para menores e para quem não informou a idade, o Jogo nem sequer ativa esse serviço. Se você se conectar:</p>
     <ul>
-      <li>as conquistas obtidas são marcadas também no seu perfil do Google Play Games; e</li>
-      <li>a cópia do seu progresso é salva em "Jogos salvos" na sua conta Google, em vez de no servidor do Jogo (o servidor do Jogo continua sendo usado para o ranking do modo infinito e validação de resultados).</li>
+      <li>as conquistas obtidas são marcadas também no seu perfil do Google Play Games;</li>
+      <li>a cópia do seu progresso é salva em "Jogos salvos" na sua conta Google, em vez de no servidor do Jogo (o servidor do Jogo continua sendo usado para o ranking do modo infinito e validação de resultados); e</li>
+      <li>sua conta anônima do servidor do Jogo é vinculada ao seu identificador de jogador do Google Play Games, para que todos os seus dispositivos com essa conta do Google usem a mesma conta do Jogo (uma única posição no ranking e as mesmas compras). Se outro dispositivo seu já tinha a própria conta anônima, ao se vincular essa conta é excluída automaticamente com os dados dela no servidor; seu progresso continua em "Jogos salvos".</li>
     </ul>
     <p>O Google trata esses dados com seu perfil de jogador e sua própria política de privacidade. O Jogo não lê seu e-mail nem seus contatos do Google.</p>
 
@@ -398,7 +408,7 @@ window.LEGAL_I18N.fr = {
   title: "Politique de confidentialité — Immuno Frontline",
   html: `
     <h1>Politique de confidentialité d'Immuno Frontline</h1>
-    <p class="meta">Dernière mise à jour : 26 novembre 2026</p>
+    <p class="meta">Dernière mise à jour : 1er décembre 2026</p>
 
     <p>Cette politique explique quelles informations utilise <strong>Immuno Frontline</strong> (le « Jeu »), un jeu éducatif de tower defense sur le système immunitaire pour Android publié par <strong>DonP</strong> (ci-après « nous »). Le Jeu est conçu pour tous les âges et peut être utilisé par des mineurs ; nous l'avons donc conçu pour recueillir le moins de données possible.</p>
 
@@ -480,6 +490,10 @@ window.LEGAL_I18N.fr = {
           <td>Permettre de vous connecter à votre compte anonyme depuis un autre téléphone (section 5.1).</td>
         </tr>
         <tr>
+          <td>Uniquement si vous vous connectez à Google Play Jeux (18 ans et plus) : votre identifiant de joueur Google Play Jeux</td>
+          <td>Utiliser le même compte du Jeu sur tous vos appareils connectés à ce compte Google (section 8).</td>
+        </tr>
+        <tr>
           <td>Verdict d'intégrité de l'envoi au classement (accepté ou refusé), sans le certificat</td>
           <td>Empêcher la publication de scores provenant de copies modifiées du Jeu ou de téléphones altérés.</td>
         </tr>
@@ -514,8 +528,9 @@ window.LEGAL_I18N.fr = {
     <h2>8. Google Play Jeux (adultes de plus de 18 ans uniquement)</h2>
     <p>Si l'écran d'âge confirme avec certitude que vous avez plus de 18 ans, le Jeu vous propose de vous connecter à <strong>Google Play Jeux</strong> depuis les Paramètres. Pour les mineurs et ceux qui n'indiquent pas leur âge, ce service n'est même pas activé. Si vous vous connectez :</p>
     <ul>
-      <li>les succès obtenus sont également enregistrés sur votre profil Google Play Jeux ; et</li>
-      <li>la copie de votre progression est enregistrée dans « Jeux enregistrés » de votre compte Google plutôt que sur le serveur du Jeu (le serveur du Jeu reste utilisé pour le classement du mode infini et la validation des résultats).</li>
+      <li>les succès obtenus sont également enregistrés sur votre profil Google Play Jeux ;</li>
+      <li>la copie de votre progression est enregistrée dans « Jeux enregistrés » de votre compte Google plutôt que sur le serveur du Jeu (le serveur du Jeu reste utilisé pour le classement du mode infini et la validation des résultats) ; et</li>
+      <li>votre compte anonyme du serveur du Jeu est associé à votre identifiant de joueur Google Play Jeux, afin que tous vos appareils avec ce compte Google utilisent le même compte du Jeu (une seule place au classement et les mêmes achats). Si un autre de vos appareils avait déjà son propre compte anonyme, ce compte et ses données sur le serveur sont supprimés automatiquement lors de l'association ; votre progression est conservée dans « Jeux sauvegardés ».</li>
     </ul>
     <p>Google traite ces données selon votre profil de joueur et sa propre politique de confidentialité. Le Jeu ne lit ni votre courriel ni vos contacts Google.</p>
 
@@ -595,7 +610,7 @@ window.LEGAL_I18N.ja = {
   title: "プライバシーポリシー — Immuno Frontline",
   html: `
     <h1>Immuno Frontline プライバシーポリシー</h1>
-    <p class="meta">最終更新日：2026年11月26日</p>
+    <p class="meta">最終更新日：2026年12月1日</p>
 
     <p>本ポリシーは、<strong>DonP</strong>（以下「当社」）が提供する Android 向け免疫系教育タワーディフェンスゲーム <strong>Immuno Frontline</strong>（以下「本ゲーム」）においてどのような情報を取り扱うかを説明します。本ゲームは全年齢向けであり未成年者もプレイする可能性があるため、収集する情報を必要最小限にとどめる設計としています。</p>
 
@@ -677,6 +692,10 @@ window.LEGAL_I18N.ja = {
           <td>別端末から匿名アカウントへサインインできるようにするため（第5.1項）。</td>
         </tr>
         <tr>
+          <td>Google Play ゲームに接続した場合のみ（18歳以上）：Google Play ゲームのプレイヤーID</td>
+          <td>同じGoogleアカウントでログインしているすべての端末で、同じゲームアカウントを使うため（第8項）。</td>
+        </tr>
+        <tr>
           <td>ランキング送信時の整合性判定（受理または拒否）。証明書は含まない</td>
           <td>改変されたゲームのコピーや改ざんされた端末からのスコアの公開を防ぐため。</td>
         </tr>
@@ -713,6 +732,7 @@ window.LEGAL_I18N.ja = {
     <ul>
       <li>獲得した実績が Google Play ゲームのプロフィールにも記録されます。</li>
       <li>進行データのバックアップがゲームサーバーではなく Google アカウントの「保存済みゲーム」に保存されます（エンドレスモードのランキングと結果検証には引き続きゲームサーバーを使用します）。</li>
+      <li>ゲームサーバーの匿名アカウントがGoogle Play ゲームのプレイヤーIDと連携され、そのGoogleアカウントのすべての端末で同じゲームアカウントを使います（ランキングの順位は1つ、購入も共通）。別の端末にすでに独自の匿名アカウントがあった場合、連携時にそのアカウントとサーバー上のデータは自動的に削除されます。進行状況は「保存したゲーム」に残ります。</li>
     </ul>
     <p>これらのデータは Google がゲーマープロフィールおよび独自のプライバシーポリシーに従って取り扱います。本ゲームが Google のメールや連絡先を読み取ることはありません。</p>
 
@@ -792,7 +812,7 @@ window.LEGAL_I18N.ko = {
   title: "개인정보 처리방침 — Immuno Frontline",
   html: `
     <h1>Immuno Frontline 개인정보 처리방침</h1>
-    <p class="meta">최종 업데이트: 2026년 11월 26일</p>
+    <p class="meta">최종 업데이트: 2026년 12월 1일</p>
 
     <p>본 방침은 <strong>DonP</strong>(이하 "당사")가 제공하는 Android용 면역 체계 교육 타워 디펜스 게임 <strong>Immuno Frontline</strong>("게임")이 어떤 정보를 사용하는지 설명합니다. 이 게임은 모든 연령대를 위한 게임이며 미성년자도 플레이할 수 있으므로, 수집하는 정보를 최소화하도록 설계되었습니다.</p>
 
@@ -874,6 +894,10 @@ window.LEGAL_I18N.ko = {
           <td>다른 기기에서 익명 계정에 로그인할 수 있도록 하기 위함(5.1항).</td>
         </tr>
         <tr>
+          <td>Google Play 게임즈에 연결한 경우에만(만 18세 이상): Google Play 게임즈 플레이어 ID</td>
+          <td>같은 Google 계정으로 로그인한 모든 기기에서 같은 게임 계정을 사용하기 위해(8항).</td>
+        </tr>
+        <tr>
           <td>랭킹 제출에 대한 무결성 판정(수락 또는 거부), 인증서 제외</td>
           <td>변조된 게임 사본이나 조작된 기기의 점수가 공개되는 것을 막기 위해.</td>
         </tr>
@@ -910,6 +934,7 @@ window.LEGAL_I18N.ko = {
     <ul>
       <li>달성한 업적이 Google Play 게임즈 프로필에도 기록됩니다.</li>
       <li>진행 상황 백업이 게임 서버 대신 Google 계정의 "저장된 게임"에 저장됩니다(무한 모드 랭킹과 결과 검증에는 계속 게임 서버 사용).</li>
+      <li>게임 서버의 익명 계정이 Google Play 게임즈 플레이어 ID와 연결되어, 그 Google 계정을 쓰는 모든 기기가 같은 게임 계정을 사용합니다(랭킹 순위는 하나, 구매도 동일). 다른 기기에 이미 별도의 익명 계정이 있었다면, 연결될 때 그 계정과 서버의 데이터는 자동으로 삭제되며 진행 상황은 '저장된 게임'에 남습니다.</li>
     </ul>
     <p>Google은 게이머 프로필 및 자체 개인정보 처리방침에 따라 해당 데이터를 처리합니다. 게임은 Google 이메일이나 연락처를 읽지 않습니다.</p>
 
@@ -989,7 +1014,7 @@ window.LEGAL_I18N.id = {
   title: "Kebijakan Privasi — Immuno Frontline",
   html: `
     <h1>Kebijakan Privasi Immuno Frontline</h1>
-    <p class="meta">Pembaruan terakhir: 26 November 2026</p>
+    <p class="meta">Pembaruan terakhir: 1 Desember 2026</p>
 
     <p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh <strong>Immuno Frontline</strong> ("Game"), sebuah game edukasi pertahanan menara tentang sistem kekebalan tubuh untuk Android yang diterbitkan oleh <strong>DonP</strong> (selanjutnya disebut "kami"). Game ini dirancang untuk semua umur dan dapat dimainkan oleh anak di bawah umur, sehingga kami merancangnya untuk mengumpulkan data seminimal mungkin.</p>
 
@@ -1071,6 +1096,10 @@ window.LEGAL_I18N.id = {
           <td>Memungkinkan masuk ke akun anonim Anda dari ponsel lain (bagian 5.1).</td>
         </tr>
         <tr>
+          <td>Hanya jika Anda terhubung ke Google Play Games (dewasa 18+): ID pemain Google Play Games Anda</td>
+          <td>Menggunakan akun Game yang sama di semua perangkat Anda yang masuk dengan akun Google tersebut (bagian 8).</td>
+        </tr>
+        <tr>
           <td>Putusan integritas untuk pengiriman ke peringkat (diterima atau ditolak), tanpa sertifikat</td>
           <td>Mencegah skor dari salinan Game yang dimodifikasi atau ponsel yang dimanipulasi dipublikasikan.</td>
         </tr>
@@ -1105,8 +1134,9 @@ window.LEGAL_I18N.id = {
     <h2>8. Google Play Games (khusus dewasa 18+)</h2>
     <p>Jika layar usia memastikan Anda berusia di atas 18 tahun, Game menawarkan koneksi ke <strong>Google Play Games</strong> dari Pengaturan. Bagi anak di bawah umur dan siapa pun yang tidak menyebutkan usianya, Game bahkan tidak mengaktifkan layanan ini. Jika Anda terhubung:</p>
     <ul>
-      <li>pencapaian yang Anda raih juga tercatat di profil Google Play Games Anda; dan</li>
-      <li>cadangan progres Anda disimpan di "Permainan Tersimpan" pada akun Google Anda alih-alih di server Game (server Game tetap dipakai untuk papan peringkat mode tanpa batas dan validasi hasil).</li>
+      <li>pencapaian yang Anda raih juga tercatat di profil Google Play Games Anda;</li>
+      <li>cadangan progres Anda disimpan di "Permainan Tersimpan" pada akun Google Anda alih-alih di server Game (server Game tetap dipakai untuk papan peringkat mode tanpa batas dan validasi hasil); dan</li>
+      <li>akun anonim Anda di server Game ditautkan ke ID pemain Google Play Games Anda, sehingga semua perangkat Anda dengan akun Google tersebut memakai akun Game yang sama (satu posisi di peringkat dan pembelian yang sama). Jika perangkat Anda yang lain sudah memiliki akun anonimnya sendiri, akun itu beserta datanya di server dihapus otomatis saat ditautkan; progres Anda tetap tersimpan di "Game Tersimpan".</li>
     </ul>
     <p>Google memproses data tersebut sesuai profil pemain dan kebijakan privasinya sendiri. Game tidak membaca email atau kontak Google Anda.</p>
 
