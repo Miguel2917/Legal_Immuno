@@ -3,7 +3,7 @@ window.LEGAL_I18N = {
     title: "Terms and Conditions — Immuno Frontline",
     html: `
   <h1>Immuno Frontline Terms and Conditions</h1>
-  <p class="meta">Last updated: November 23, 2026</p>
+  <p class="meta">Last updated: December 5, 2026</p>
 
   <p>These Terms and Conditions ("Terms") govern your use of <strong>Immuno Frontline</strong> (the "Game"), published by <strong>DonP</strong> ("we", "us"). By downloading, installing, or playing the Game, you agree to these Terms. If you do not agree, do not use the Game. How we handle your data is explained in the <a href="index.html">Privacy Policy</a>.</p>
 
@@ -80,7 +80,7 @@ window.LEGAL_I18N = {
     <li><strong>Email:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
     <li><strong>Price and payment:</strong> as shown on Google Play before each purchase (no shipping fees; internet connection costs are borne by the user); paid at the time of purchase using payment methods supported by Google Play.</li>
     <li><strong>Delivery:</strong> the tower is unlocked or the pack items are added to the medkit as soon as Google Play confirms payment.</li>
-    <li><strong>Returns / Refunds:</strong> according to Google Play's refund policy and the laws of your country.</li>
+    <li><strong>Returns / Refunds:</strong> according to Google Play's refund policy and the laws of your country. If Google refunds the money, the Game takes back what that purchase gave.</li>
   </ul>
   <p>You may use these details for any inquiry regarding these Terms or the Game.</p>
 
@@ -92,7 +92,7 @@ window.LEGAL_I18N = {
     title: "Termos e Condições — Immuno Frontline",
     html: `
   <h1>Termos e Condições de Immuno Frontline</h1>
-  <p class="meta">Última atualização: 23 de novembro de 2026</p>
+  <p class="meta">Última atualização: 5 de dezembro de 2026</p>
 
   <p>Estes Termos e Condições ("Termos") regem o uso de <strong>Immuno Frontline</strong> (o "Jogo"), publicado por <strong>DonP</strong> (doravante, "nós"). Ao baixar, instalar ou jogar o Jogo, você concorda com estes Termos. Se não concordar, não use o Jogo. O uso dos seus dados é explicado na <a href="index.html">Política de Privacidade</a>.</p>
 
@@ -169,7 +169,7 @@ window.LEGAL_I18N = {
     <li><strong>E-mail:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
     <li><strong>Preço e pagamento:</strong> o indicado no Google Play antes de cada compra (sem custos de envio; o custo da conexão à internet fica por conta do usuário); pago no momento da compra pelos meios aceitos pelo Google Play.</li>
     <li><strong>Entrega:</strong> a torre é desbloqueada ou os itens do pacote são adicionados ao kit médico assim que o Google Play confirma o pagamento.</li>
-    <li><strong>Devoluções e reembolsos:</strong> conforme a política de reembolsos do Google Play e a legislação do seu país.</li>
+    <li><strong>Devoluções e reembolsos:</strong> conforme a política de reembolsos do Google Play e a legislação do seu país. Se o Google devolver o dinheiro, o Jogo retira o que essa compra deu.</li>
   </ul>
   <p>Você pode usar estes dados para qualquer consulta sobre estes Termos ou sobre o Jogo.</p>
 
@@ -181,7 +181,7 @@ window.LEGAL_I18N = {
     title: "Conditions d'utilisation — Immuno Frontline",
     html: `
   <h1>Conditions d'utilisation d'Immuno Frontline</h1>
-  <p class="meta">Dernière mise à jour : 23 novembre 2026</p>
+  <p class="meta">Dernière mise à jour : 5 décembre 2026</p>
 
   <p>Les présentes Conditions d'utilisation (« Conditions ») régissent l'utilisation d'<strong>Immuno Frontline</strong> (le « Jeu »), publié par <strong>DonP</strong> (ci-après « nous »). En téléchargeant, installant ou utilisant le Jeu, vous acceptez ces Conditions. Si vous n'êtes pas d'accord, n'utilisez pas le Jeu. L'utilisation de vos données est expliquée dans la <a href="index.html">Politique de confidentialité</a>.</p>
 
@@ -258,7 +258,7 @@ window.LEGAL_I18N = {
     <li><strong>Courriel :</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
     <li><strong>Prix et paiement :</strong> celui indiqué sur Google Play avant chaque achat (sans frais de livraison ; les frais de connexion Internet sont à la charge de l'utilisateur) ; paiement au moment de l'achat via les moyens acceptés par Google Play.</li>
     <li><strong>Livraison :</strong> la tour est débloquée ou les aides du pack sont ajoutées à la trousse médicale dès que Google Play confirme le paiement.</li>
-    <li><strong>Retours et remboursements :</strong> selon la politique de remboursement de Google Play et la loi de votre pays.</li>
+    <li><strong>Retours et remboursements :</strong> selon la politique de remboursement de Google Play et la loi de votre pays. Si Google rembourse l'achat, le Jeu retire ce que cet achat a donné.</li>
   </ul>
   <p>Vous pouvez utiliser ces coordonnées pour toute question relative aux présentes Conditions ou au Jeu.</p>
 
@@ -270,7 +270,7 @@ window.LEGAL_I18N = {
     title: "利用規約・特定商取引法に基づく表示 — Immuno Frontline",
     html: `
   <h1>Immuno Frontline 利用規約</h1>
-  <p class="meta">最終更新日：2026年11月23日</p>
+  <p class="meta">最終更新日：2026年12月5日</p>
 
   <p>本利用規約（以下「本規約」）は、<strong>DonP</strong>（以下「当社」）が提供する <strong>Immuno Frontline</strong>（以下「本ゲーム」）の利用条件を定めるものです。本ゲームをダウンロード、インストールまたはプレイすることにより、お客様は本規約に同意したものとみなされます。同意いただけない場合は本ゲームをご利用にならないでください。データの取扱いについては<a href="index.html">プライバシーポリシー</a>をご確認ください。</p>
 
@@ -347,7 +347,7 @@ window.LEGAL_I18N = {
     <li><strong>メールアドレス：</strong><a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a></li>
     <li><strong>販売価格・お支払い方法および時期：</strong>各購入画面（Google Play）に表示される金額（税込・送料なし。通信料はお客様負担）。Google Play が対応する決済手段により、購入手続き完了時にお支払いいただきます。</li>
     <li><strong>商品の引渡時期：</strong>Google Play による決済確認後、直ちにプレミアムタワーが解放され、またはパックのアイテムが救急キットへ付与されます。</li>
-    <li><strong>返品・キャンセル・払い戻し：</strong>デジタルコンテンツの性質上、Google Play の払い戻しポリシーおよびお住まいの国の法令に従って対応します。</li>
+    <li><strong>返品・キャンセル・払い戻し：</strong>デジタルコンテンツの性質上、Google Play の払い戻しポリシーおよびお住まいの国の法令に従って対応します。払い戻しが行われた場合、その購入で付与されたアイテム（プレミアムタワーまたはパックの回数）はゲームから取り除かれます。</li>
   </ul>
   <p>本規約または本ゲームに関するお問い合わせは、上記連絡先までご連絡ください。</p>
 
@@ -359,7 +359,7 @@ window.LEGAL_I18N = {
     title: "이용약관 — Immuno Frontline",
     html: `
   <h1>Immuno Frontline 이용약관</h1>
-  <p class="meta">최종 업데이트: 2026년 11월 23일</p>
+  <p class="meta">최종 업데이트: 2026년 12월 5일</p>
 
   <p>본 이용약관("약관")은 <strong>DonP</strong>(이하 "당사")가 제공하는 <strong>Immuno Frontline</strong>("게임")의 이용 조건을 규정합니다. 게임을 다운로드, 설치 또는 플레이함으로써 귀하는 본 약관에 동의하게 됩니다. 동의하지 않으시면 게임을 이용하지 마십시오. 귀하의 데이터 처리 방식은 <a href="index.html">개인정보 처리방침</a>에 설명되어 있습니다.</p>
 
@@ -436,7 +436,7 @@ window.LEGAL_I18N = {
     <li><strong>이메일:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a></li>
     <li><strong>가격 및 결제:</strong> 각 구매 전 Google Play에 표시된 금액(배송비 없음, 인터넷 통신비는 사용자 부담)이며, Google Play가 지원하는 결제 수단으로 구매 시점에 결제됩니다.</li>
     <li><strong>제공 시점:</strong> Google Play가 결제를 확인하는 즉시 타워가 잠금 해제되거나 팩 아이템이 구급함에 추가됩니다.</li>
-    <li><strong>환불 및 취소:</strong> Google Play 환불 정책 및 거주 국가의 관련 법령에 따릅니다.</li>
+    <li><strong>환불 및 취소:</strong> Google Play 환불 정책 및 거주 국가의 관련 법령에 따릅니다. Google이 환불하면 게임은 그 구매로 받은 것을 회수합니다.</li>
   </ul>
   <p>본 약관이나 게임에 관한 모든 문의는 위 연락처로 보내 주시기 바랍니다.</p>
 
@@ -448,7 +448,7 @@ window.LEGAL_I18N = {
     title: "Syarat dan Ketentuan — Immuno Frontline",
     html: `
   <h1>Syarat dan Ketentuan Immuno Frontline</h1>
-  <p class="meta">Pembaruan terakhir: 23 November 2026</p>
+  <p class="meta">Pembaruan terakhir: 5 Desember 2026</p>
 
   <p>Syarat dan Ketentuan ini ("Syarat") mengatur penggunaan <strong>Immuno Frontline</strong> ("Game"), yang diterbitkan oleh <strong>DonP</strong> (selanjutnya disebut "kami"). Dengan mengunduh, memasang, atau memainkan Game, Anda menyetujui Syarat ini. Jika Anda tidak setuju, jangan gunakan Game. Penggunaan data Anda dijelaskan dalam <a href="index.html">Kebijakan Privasi</a>.</p>
 
@@ -525,7 +525,7 @@ window.LEGAL_I18N = {
     <li><strong>Email:</strong> <a href="mailto:soporte.nanplayer@hotmail.com">soporte.nanplayer@hotmail.com</a>.</li>
     <li><strong>Harga dan pembayaran:</strong> sebagaimana tertera di Google Play sebelum setiap pembelian (tanpa biaya pengiriman; biaya koneksi internet ditanggung pengguna); dibayar saat pembelian dengan metode pembayaran yang didukung Google Play.</li>
     <li><strong>Pengiriman:</strong> menara langsung terbuka atau bantuan paket langsung ditambahkan ke kotak P3K segera setelah Google Play mengonfirmasi pembayaran.</li>
-    <li><strong>Pengembalian dana:</strong> sesuai kebijakan pengembalian dana Google Play dan hukum negara Anda.</li>
+    <li><strong>Pengembalian dana:</strong> sesuai kebijakan pengembalian dana Google Play dan hukum negara Anda. Jika Google mengembalikan dana, Game menarik kembali apa yang diberikan pembelian tersebut.</li>
   </ul>
   <p>Anda dapat menggunakan informasi ini untuk pertanyaan apa pun mengenai Syarat ini atau Game.</p>
 

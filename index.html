@@ -13,7 +13,7 @@
     <nav id="lang-bar" class="lang-bar" aria-label="Idioma"></nav>
     <div id="doc-content">
     <h1>Política de Privacidad de Immuno Frontline</h1>
-    <p class="meta">Última actualización: 1 de diciembre de 2026</p>
+    <p class="meta">Última actualización: 5 de diciembre de 2026</p>
 
     <p>Esta política explica qué información utiliza <strong>Immuno Frontline</strong> (el "Juego"), un juego educativo
       de defensa de torres sobre el sistema inmunitario para Android, publicado por <strong>DonP</strong> (en adelante,
@@ -65,7 +65,8 @@
     <ul>
       <li><strong>Progreso:</strong> niveles desbloqueados, estrellas, ADN (la moneda gratuita del Juego), mejoras del
         Laboratorio, rangos de habilidades, botiquín, equipo de torres elegido en cada nivel, torres maestras, torres
-        premium compradas, logros, récord del modo infinito, escenas, cómics y tarjetas de novedades ya vistas y el
+        premium compradas, logros, la Incubadora y el Salón de la memoria (las células que cuidas y sus nombres, que el
+        Juego genera solo: tú no escribes nada), récord del modo infinito, escenas, cómics y tarjetas de novedades ya vistas y el
         temporizador de turnos del Laboratorio.</li>
       <li><strong>Ajustes:</strong> idioma, volumen de música y efectos, accesibilidad (modo daltónico, tamaño de texto,
         menos movimiento), fluidez (30 o 60 FPS) y tu elección de privacidad para los anuncios.
@@ -141,6 +142,10 @@
           <td>Veredicto de integridad del envío al ranking (aceptado o rechazado), sin el certificado</td>
           <td>Impedir que se publiquen puntuaciones de copias modificadas del Juego o de teléfonos manipulados.</td>
         </tr>
+        <tr>
+          <td>Registro de cada compra: producto, número de pedido de Google, estado de la compra y una huella (resumen SHA-256) del comprobante de compra, nunca el comprobante en sí</td>
+          <td>Retirar lo comprado si Google devuelve el dinero de esa compra (prevención de fraude, sección 7).</td>
+        </tr>
       </table>
     </div>
     <p>Como en cualquier conexión a internet, Unity recibe además datos técnicos de la conexión (como la dirección IP y
@@ -204,6 +209,12 @@
       botón <strong>Restaurar compras</strong> (las compras consumibles no se restauran una vez usadas o borradas). Más
       información: <a href="https://policies.google.com/privacy?hl=es" target="_blank" rel="noopener">política de
         privacidad de Google</a>.</p>
+    <p><strong>Si Google devuelve el dinero de una compra.</strong> Para poder retirar lo que dio una compra devuelta, el servidor del Juego guarda de cada compra, en una zona protegida que solo el servidor puede cambiar (datos protegidos de Cloud Save): el producto, el número de pedido de Google (<code>orderId</code>), el estado de la compra y una huella (resumen SHA-256) del comprobante de compra, nunca el comprobante en sí. También guarda una lista interna que une esa huella con tu identificador anónimo de jugador, para saber de qué cuenta es cada compra. Varias veces al día el servidor pregunta a Google si alguna compra fue devuelta. Si lo fue:</p>
+    <ul>
+      <li>una <strong>torre premium</strong> devuelta deja de ser tuya: las estrellas y los récords que conseguiste con ella vuelven a los que tenías sin ella, y tu puntuación del ranking se reescribe sin ella;</li>
+      <li>un <strong>Pack clínico</strong> devuelto quita sus ayudas del botiquín; si ya usaste algunas, quedan como deuda y las próximas ayudas de ese tipo que ganes la pagan primero.</li>
+    </ul>
+    <p>Los niveles que ya abriste siguen abiertos y no pierdes ADN. Este registro se guarda mientras exista tu cuenta y se borra entero con <strong>Eliminar mi cuenta y datos</strong>.</p>
 
     <h2>8. Google Play Juegos (solo mayores de 18)</h2>
     <p>Si la pantalla de edad indica con seguridad que eres mayor de 18 años, el Juego te ofrece conectarte a
@@ -254,6 +265,8 @@
       <li><strong>Ranking histórico:</strong> se mantiene mientras exista tu cuenta.</li>
       <li><strong>Registros de errores del servidor:</strong> cuando el servidor rechaza una puntuación, el registro (con el
         motivo y tu identificador anónimo de jugador) se borra automáticamente a los 7 días.</li>
+      <li><strong>Registro de compras para devoluciones:</strong> mientras exista tu cuenta. Se borra entero (también la
+        lista interna que lo une a tu cuenta) al usar <strong>Eliminar mi cuenta y datos</strong>.</li>
       <li><strong>Google y Unity:</strong> conservan los datos técnicos, de anuncios y de compras durante los plazos de
         sus propias políticas y los que exija la ley.</li>
     </ul>
@@ -315,8 +328,8 @@
         código de recuperación, ranking del modo infinito, validación de resultados y entrega o restauración de compras.</li>
       <li><strong>Consentimiento:</strong> anuncios personalizados para mayores de edad (gestionado con Google UMP y
         revocable en cualquier momento) y conexión opcional a Google Play Juegos para mayores de 18 años.</li>
-      <li><strong>Interés legítimo:</strong> seguridad del servidor, prevención de trampas y prevención de fraude
-        técnico.</li>
+      <li><strong>Interés legítimo:</strong> seguridad del servidor, prevención de trampas, prevención de fraude
+        técnico y prevención de fraude en las compras (retirar lo comprado si Google devuelve el dinero, sección 7).</li>
       <li><strong>Cumplimiento de obligaciones legales:</strong> protección reforzada de menores (pantalla de edad
         neutra) y atención de tus solicitudes de derechos.</li>
     </ul>
