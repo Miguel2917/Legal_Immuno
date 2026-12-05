@@ -4,7 +4,7 @@ window.LEGAL_I18N.en = {
   title: "Privacy Policy — Immuno Frontline",
   html: `
     <h1>Immuno Frontline Privacy Policy</h1>
-    <p class="meta">Last updated: December 1, 2026</p>
+    <p class="meta">Last updated: December 5, 2026</p>
 
     <p>This policy explains what information <strong>Immuno Frontline</strong> (the "Game"), an educational tower defense game about the immune system for Android published by <strong>DonP</strong> ("we", "us"), uses. The Game is designed for all ages and may be played by minors, so we built it to collect as little data as possible.</p>
 
@@ -36,7 +36,7 @@ window.LEGAL_I18N.en = {
     <h2>3. Data stored on your phone</h2>
     <p>To work properly, the Game stores on your device:</p>
     <ul>
-      <li><strong>Progress:</strong> unlocked levels, stars, DNA (the Game's free currency), Lab upgrades, ability ranks, medkit, tower loadout chosen per level, master towers, purchased premium towers, achievements, endless mode high score, cutscenes, comics and news cards already seen, and the Lab turn timer.</li>
+      <li><strong>Progress:</strong> unlocked levels, stars, DNA (the Game's free currency), Lab upgrades, ability ranks, medkit, tower loadout chosen per level, master towers, purchased premium towers, achievements, the Incubator and the Hall of memory (the cells you raise and their names, which the Game generates by itself: you never type anything), endless mode high score, cutscenes, comics and news cards already seen, and the Lab turn timer.</li>
       <li><strong>Settings:</strong> language, music and sound effects volume, accessibility (colorblind mode, text size, reduced motion), frame rate (30 or 60 FPS), and your ad privacy choice.</li>
       <li><strong>Birth year</strong> (or "Prefer not to say"), see section 4.</li>
       <li><strong>Leaderboard nickname</strong>, stored as a code (for example, <code>N2_5_427</code>) rather than text.</li>
@@ -93,6 +93,10 @@ window.LEGAL_I18N.en = {
           <td>Integrity verdict for the ranking submission (accepted or rejected), without the certificate</td>
           <td>Prevent scores from modified copies of the Game or tampered phones from being published.</td>
         </tr>
+        <tr>
+          <td>Record of each purchase: product, Google order number, purchase status, and a fingerprint (SHA-256 hash) of the purchase receipt, never the receipt itself</td>
+          <td>Take back what a purchase gave if Google refunds it (fraud prevention, section 7).</td>
+        </tr>
       </table>
     </div>
     <p>As with any internet connection, Unity also receives technical connection data (such as IP address and device model/OS) to provide and protect the service. We do not use the server to show ads or build profiles. More information: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity Privacy Policy</a>.</p>
@@ -120,6 +124,12 @@ window.LEGAL_I18N.en = {
 
     <h2>7. In-app purchases (Google Play)</h2>
     <p>The Game offers optional in-app purchases: four <strong>premium towers</strong> (each a one-time permanent purchase) and a consumable pack of medkit aids (<strong>Clinical Pack</strong>, with exact fixed contents; its items can also be earned for free by playing). The final price is always displayed before paying. There are no subscriptions, paid virtual currencies, loot boxes, or paid random rewards. Purchases are processed by <strong>Google Play</strong>: we never receive or store your card number or banking details. We receive purchase confirmation from Google (product, identifier, and purchase status) to deliver the purchased tower or pack and, for permanent premium towers, to restore them with the <strong>Restore purchases</strong> button (consumable purchases are not restored once used or cleared). More information: <a href="https://policies.google.com/privacy?hl=en" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+    <p><strong>If Google refunds a purchase.</strong> So that it can take back what a refunded purchase gave, the Game server keeps, for each purchase, in a protected area that only the server can change (Cloud Save protected data): the product, the Google order number (<code>orderId</code>), the purchase status, and a fingerprint (SHA-256 hash) of the purchase receipt, never the receipt itself. It also keeps an internal list that links that fingerprint to your anonymous player identifier, to know which account each purchase belongs to. Several times a day the server asks Google whether any purchase was refunded. If so:</p>
+    <ul>
+      <li>a refunded <strong>premium tower</strong> is no longer yours: the stars and records you earned with it go back to what you had without it, and your leaderboard score is rewritten without it;</li>
+      <li>a refunded <strong>Clinical Pack</strong> removes its aids from the medkit; if you already used some, they become a debt, and the next aids of that kind you earn pay it off first.</li>
+    </ul>
+    <p>Levels you already unlocked stay unlocked and you do not lose DNA. This record is kept for as long as your account exists and is fully deleted with <strong>Delete my account and data</strong>.</p>
 
     <h2>8. Google Play Games (adults 18+ only)</h2>
     <p>If the age screen confirms you are certainly over 18, the Game offers to connect to <strong>Google Play Games</strong> from Settings. For minors and anyone who did not share their age, the Game does not even enable this service. If you connect:</p>
@@ -149,6 +159,7 @@ window.LEGAL_I18N.en = {
       <li><strong>Weekly leaderboard:</strong> resets every Monday at 00:00 UTC and the finished week's scores are discarded; we do not store past weekly standings. Deleting your account removes your scores from both the current weekly and all-time leaderboards.</li>
       <li><strong>All-time leaderboard:</strong> kept for as long as your account exists.</li>
       <li><strong>Server error records:</strong> when the server rejects a score, the record (with the reason and your anonymous player identifier) is automatically deleted after 7 days.</li>
+      <li><strong>Purchase record for refunds:</strong> for as long as your account exists. It is fully deleted (including the internal list that links it to your account) when you use <strong>Delete my account and data</strong>.</li>
       <li><strong>Google and Unity:</strong> retain technical, advertising, and purchase data for the periods set out in their own policies and as required by law.</li>
     </ul>
 
@@ -181,7 +192,7 @@ window.LEGAL_I18N.en = {
     <ul>
       <li><strong>Performance of the service you request:</strong> anonymous account, cloud progress backup, recovery code, endless mode leaderboard, result validation, and delivery or restoration of purchases.</li>
       <li><strong>Consent:</strong> personalized ads for adults (managed via Google UMP and revocable at any time) and optional connection to Google Play Games for adults over 18.</li>
-      <li><strong>Legitimate interest:</strong> server security, anti-cheat protection, and technical fraud prevention.</li>
+      <li><strong>Legitimate interest:</strong> server security, anti-cheat protection, technical fraud prevention, and purchase fraud prevention (taking back what a purchase gave if Google refunds it, section 7).</li>
       <li><strong>Compliance with legal obligations:</strong> enhanced protection of minors (neutral age screen) and handling of your rights requests.</li>
     </ul>
 
@@ -206,7 +217,7 @@ window.LEGAL_I18N.pt = {
   title: "Política de Privacidade — Immuno Frontline",
   html: `
     <h1>Política de Privacidade de Immuno Frontline</h1>
-    <p class="meta">Última atualização: 1 de dezembro de 2026</p>
+    <p class="meta">Última atualização: 5 de dezembro de 2026</p>
 
     <p>Esta política explica quais informações o <strong>Immuno Frontline</strong> (o "Jogo"), um jogo educativo de defesa de torres sobre o sistema imunológico para Android, publicado por <strong>DonP</strong> (doravante, "nós"), utiliza. O Jogo foi pensado para todas as idades e pode ser usado por menores, por isso o projetamos para coletar o mínimo possível.</p>
 
@@ -238,7 +249,7 @@ window.LEGAL_I18N.pt = {
     <h2>3. Dados salvos no seu telefone</h2>
     <p>Para funcionar, o Jogo salva no seu dispositivo:</p>
     <ul>
-      <li><strong>Progresso:</strong> fases desbloqueadas, estrelas, DNA (a moeda gratuita do Jogo), melhorias do Laboratório, níveis de habilidades, kit médico, equipe de torres escolhida em cada fase, torres mestras, torres premium compradas, conquistas, recorde do modo infinito, cenas, quadrinhos e cartões de novidades já vistos e o temporizador de turnos do Laboratório.</li>
+      <li><strong>Progresso:</strong> fases desbloqueadas, estrelas, DNA (a moeda gratuita do Jogo), melhorias do Laboratório, níveis de habilidades, kit médico, equipe de torres escolhida em cada fase, torres mestras, torres premium compradas, conquistas, a Incubadora e o Salão da memória (as células que você cuida e os nomes delas, que o próprio Jogo gera: você não escreve nada), recorde do modo infinito, cenas, quadrinhos e cartões de novidades já vistos e o temporizador de turnos do Laboratório.</li>
       <li><strong>Ajustes:</strong> idioma, volume de música e efeitos, acessibilidade (modo daltônico, tamanho de texto, menos movimento), fluidez (30 ou 60 FPS) e sua escolha de privacidade para anúncios.</li>
       <li><strong>Ano de nascimento</strong> (ou "Prefiro não dizer"), veja a seção 4.</li>
       <li><strong>Apelido do ranking</strong>, salvo como um código (por exemplo, <code>N2_5_427</code>) e não como texto.</li>
@@ -295,6 +306,10 @@ window.LEGAL_I18N.pt = {
           <td>Veredicto de integridade do envio ao ranking (aceito ou rejeitado), sem o certificado</td>
           <td>Impedir a publicação de pontuações de cópias modificadas do Jogo ou de celulares adulterados.</td>
         </tr>
+        <tr>
+          <td>Registro de cada compra: produto, número do pedido do Google, status da compra e uma impressão digital (resumo SHA-256) do comprovante de compra, nunca o comprovante em si</td>
+          <td>Retirar o que a compra deu se o Google devolver o dinheiro dela (prevenção de fraude, seção 7).</td>
+        </tr>
       </table>
     </div>
     <p>Como em qualquer conexão à internet, a Unity também recebe dados técnicos da conexão (como endereço IP, modelo e sistema do dispositivo) para prestar e proteger o serviço. Não usamos o servidor para exibir publicidade nem criar perfis. Mais informações: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">política de privacidade da Unity</a>.</p>
@@ -322,6 +337,12 @@ window.LEGAL_I18N.pt = {
 
     <h2>7. Compras no aplicativo (Google Play)</h2>
     <p>O Jogo oferece compras opcionais no aplicativo: quatro <strong>torres premium</strong> (cada uma com pagamento único e permanente) e um pacote consumível de ajudas para o kit médico (<strong>Pack clínico</strong>, com conteúdo fixo e exato; suas ajudas também podem ser obtidas grátis jogando). O preço final é sempre exibido antes de pagar. Não há assinaturas, moedas virtuais pagas, caixas de recompensa nem prêmios aleatórios pagos. As compras são processadas pelo <strong>Google Play</strong>: nós não recebemos nem salvamos o número do seu cartão nem dados bancários. Recebemos do Google a confirmação da compra (produto, identificador e status) para entregar a torre ou o pacote comprado e, no caso das torres premium permanentes, para restaurá-las com o botão <strong>Restaurar compras</strong> (compras consumíveis não são restauradas após usadas ou apagadas). Mais informações: <a href="https://policies.google.com/privacy?hl=pt-BR" target="_blank" rel="noopener">política de privacidade do Google</a>.</p>
+    <p><strong>Se o Google devolver o dinheiro de uma compra.</strong> Para poder retirar o que uma compra reembolsada deu, o servidor do Jogo guarda de cada compra, em uma área protegida que só o servidor pode alterar (dados protegidos do Cloud Save): o produto, o número do pedido do Google (<code>orderId</code>), o status da compra e uma impressão digital (resumo SHA-256) do comprovante de compra, nunca o comprovante em si. Também guarda uma lista interna que liga essa impressão digital ao seu identificador anônimo de jogador, para saber de qual conta é cada compra. Várias vezes por dia o servidor pergunta ao Google se alguma compra foi reembolsada. Se foi:</p>
+    <ul>
+      <li>uma <strong>torre premium</strong> reembolsada deixa de ser sua: as estrelas e os recordes que você conseguiu com ela voltam aos que você tinha sem ela, e sua pontuação no ranking é reescrita sem ela;</li>
+      <li>um <strong>Pack clínico</strong> reembolsado tira as ajudas dele do kit médico; se você já usou algumas, elas viram uma dívida, e as próximas ajudas desse tipo que você ganhar pagam essa dívida primeiro.</li>
+    </ul>
+    <p>As fases que você já desbloqueou continuam abertas e você não perde DNA. Esse registro é guardado enquanto sua conta existir e é apagado por completo com <strong>Excluir minha conta e dados</strong>.</p>
 
     <h2>8. Google Play Games (apenas maiores de 18)</h2>
     <p>Se a tela de idade indicar com segurança que você tem mais de 18 anos, o Jogo oferece a opção de conectar-se ao <strong>Google Play Games</strong> em Ajustes. Para menores e para quem não informou a idade, o Jogo nem sequer ativa esse serviço. Se você se conectar:</p>
@@ -351,6 +372,7 @@ window.LEGAL_I18N.pt = {
       <li><strong>Ranking semanal:</strong> reiniciado toda segunda-feira às 00:00 (UTC) e as pontuações da semana encerrada são descartadas: não guardamos classificações de semanas passadas. Ao excluir sua conta, suas pontuações são removidas do ranking da semana atual e do histórico.</li>
       <li><strong>Ranking histórico:</strong> mantido enquanto sua conta existir.</li>
       <li><strong>Registros de erro do servidor:</strong> quando o servidor rejeita uma pontuação, o registro (com o motivo e seu identificador anônimo de jogador) é apagado automaticamente após 7 dias.</li>
+      <li><strong>Registro de compras para reembolsos:</strong> enquanto sua conta existir. É apagado por completo (inclusive a lista interna que o liga à sua conta) ao usar <strong>Excluir minha conta e dados</strong>.</li>
       <li><strong>Google e Unity:</strong> conservam dados técnicos, de anúncios e de compras pelos prazos de suas próprias políticas e conforme exigido por lei.</li>
     </ul>
 
@@ -383,7 +405,7 @@ window.LEGAL_I18N.pt = {
     <ul>
       <li><strong>Execução do serviço solicitado:</strong> conta anônima, salvamento do progresso na nuvem, código de recuperação, ranking do modo infinito, validação de resultados e entrega ou restauração de compras.</li>
       <li><strong>Consentimento:</strong> anúncios personalizados para maiores de idade (gerenciados pelo Google UMP e revogáveis a qualquer momento) e conexão opcional ao Google Play Games para maiores de 18 anos.</li>
-      <li><strong>Interesse legítimo:</strong> segurança do servidor, prevenção de trapaças e prevenção de fraude técnica.</li>
+      <li><strong>Interesse legítimo:</strong> segurança do servidor, prevenção de trapaças, prevenção de fraude técnica e prevenção de fraude nas compras (retirar o que a compra deu se o Google devolver o dinheiro, seção 7).</li>
       <li><strong>Cumprimento de obrigações legais:</strong> proteção reforçada de menores (tela de idade neutra) e atendimento às suas solicitações de direitos.</li>
     </ul>
 
@@ -408,7 +430,7 @@ window.LEGAL_I18N.fr = {
   title: "Politique de confidentialité — Immuno Frontline",
   html: `
     <h1>Politique de confidentialité d'Immuno Frontline</h1>
-    <p class="meta">Dernière mise à jour : 1er décembre 2026</p>
+    <p class="meta">Dernière mise à jour : 5 décembre 2026</p>
 
     <p>Cette politique explique quelles informations utilise <strong>Immuno Frontline</strong> (le « Jeu »), un jeu éducatif de tower defense sur le système immunitaire pour Android publié par <strong>DonP</strong> (ci-après « nous »). Le Jeu est conçu pour tous les âges et peut être utilisé par des mineurs ; nous l'avons donc conçu pour recueillir le moins de données possible.</p>
 
@@ -440,7 +462,7 @@ window.LEGAL_I18N.fr = {
     <h2>3. Données enregistrées sur votre téléphone</h2>
     <p>Pour fonctionner, le Jeu enregistre sur votre appareil :</p>
     <ul>
-      <li><strong>Progression :</strong> niveaux débloqués, étoiles, ADN (la monnaie gratuite du Jeu), améliorations du Laboratoire, rangs de compétences, trousse médicale, équipe de tours choisie pour chaque niveau, tours maîtresses, tours premium achetées, succès, record du mode infini, scènes, bandes dessinées et cartes de nouveautés déjà vues, ainsi que le minuteur de tours du Laboratoire.</li>
+      <li><strong>Progression :</strong> niveaux débloqués, étoiles, ADN (la monnaie gratuite du Jeu), améliorations du Laboratoire, rangs de compétences, trousse médicale, équipe de tours choisie pour chaque niveau, tours maîtresses, tours premium achetées, succès, l'Incubateur et la Salle du souvenir (les cellules que vous élevez et leurs noms, que le Jeu génère lui-même : vous n'écrivez rien), record du mode infini, scènes, bandes dessinées et cartes de nouveautés déjà vues, ainsi que le minuteur de tours du Laboratoire.</li>
       <li><strong>Paramètres :</strong> langue, volume de la musique et des effets, accessibilité (mode daltonien, taille du texte, réduction des mouvements), fluidité (30 ou 60 FPS) et votre choix de confidentialité pour les publicités.</li>
       <li><strong>Année de naissance</strong> (ou « Je préfère ne pas le dire »), voir section 4.</li>
       <li><strong>Pseudonyme du classement</strong>, stocké sous forme de code (par exemple <code>N2_5_427</code>) et non de texte.</li>
@@ -497,6 +519,10 @@ window.LEGAL_I18N.fr = {
           <td>Verdict d'intégrité de l'envoi au classement (accepté ou refusé), sans le certificat</td>
           <td>Empêcher la publication de scores provenant de copies modifiées du Jeu ou de téléphones altérés.</td>
         </tr>
+        <tr>
+          <td>Registre de chaque achat : produit, numéro de commande Google, statut de l'achat et une empreinte (hachage SHA-256) du justificatif d'achat, jamais le justificatif lui-même</td>
+          <td>Retirer ce qu'un achat a donné si Google le rembourse (prévention de la fraude, section 7).</td>
+        </tr>
       </table>
     </div>
     <p>Comme lors de toute connexion Internet, Unity reçoit également des données techniques de connexion (telles que l'adresse IP, le modèle et le système de l'appareil) afin de fournir et sécuriser le service. Nous n'utilisons pas le serveur pour la publicité ni pour créer des profils. Plus d'informations : <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">politique de confidentialité d'Unity</a>.</p>
@@ -524,6 +550,12 @@ window.LEGAL_I18N.fr = {
 
     <h2>7. Achats intégrés (Google Play)</h2>
     <p>Le Jeu propose des achats intégrés facultatifs : quatre <strong>tours premium</strong> (paiement unique et permanent pour chacune) et un pack consommable d'aides pour la trousse médicale (<strong>Pack clinique</strong>, au contenu fixe et exact ; ses aides s'obtiennent aussi gratuitement en jouant). Le prix final est toujours affiché avant paiement. Il n'y a ni abonnement, ni monnaie virtuelle payante, ni coffre à butin, ni récompense aléatoire payante. Les achats sont traités par <strong>Google Play</strong> : nous ne recevons ni ne conservons votre numéro de carte ou vos données bancaires. Nous recevons de Google la confirmation d'achat (produit, identifiant et statut) afin de livrer la tour ou le pack et, pour les tours premium permanentes, de les restaurer via <strong>Restaurer les achats</strong> (les achats consommables ne sont pas restaurés une fois utilisés ou effacés). Plus d'informations : <a href="https://policies.google.com/privacy?hl=fr" target="_blank" rel="noopener">politique de confidentialité de Google</a>.</p>
+    <p><strong>Si Google rembourse un achat.</strong> Pour pouvoir retirer ce qu'a donné un achat remboursé, le serveur du Jeu conserve pour chaque achat, dans une zone protégée que seul le serveur peut modifier (données protégées de Cloud Save) : le produit, le numéro de commande Google (<code>orderId</code>), le statut de l'achat et une empreinte (hachage SHA-256) du justificatif d'achat, jamais le justificatif lui-même. Il conserve aussi une liste interne qui relie cette empreinte à votre identifiant anonyme de joueur, pour savoir à quel compte appartient chaque achat. Plusieurs fois par jour, le serveur demande à Google si un achat a été remboursé. Si c'est le cas :</p>
+    <ul>
+      <li>une <strong>tour premium</strong> remboursée ne vous appartient plus : les étoiles et les records obtenus avec elle reviennent à ceux que vous aviez sans elle, et votre score au classement est réécrit sans elle ;</li>
+      <li>un <strong>Pack clinique</strong> remboursé retire ses aides de la trousse médicale ; si vous en avez déjà utilisé, elles deviennent une dette, et les prochaines aides de ce type que vous gagnez servent d'abord à la rembourser.</li>
+    </ul>
+    <p>Les niveaux déjà débloqués restent ouverts et vous ne perdez pas d'ADN. Ce registre est conservé tant que votre compte existe et il est entièrement supprimé avec <strong>Supprimer mon compte et mes données</strong>.</p>
 
     <h2>8. Google Play Jeux (adultes de plus de 18 ans uniquement)</h2>
     <p>Si l'écran d'âge confirme avec certitude que vous avez plus de 18 ans, le Jeu vous propose de vous connecter à <strong>Google Play Jeux</strong> depuis les Paramètres. Pour les mineurs et ceux qui n'indiquent pas leur âge, ce service n'est même pas activé. Si vous vous connectez :</p>
@@ -553,6 +585,7 @@ window.LEGAL_I18N.fr = {
       <li><strong>Classement hebdomadaire :</strong> réinitialisé chaque lundi à 00h00 (UTC) et les scores de la semaine écoulée sont écartés ; nous ne conservons pas les classements des semaines passées. La suppression de votre compte retire vos scores du classement hebdomadaire en cours et du classement historique.</li>
       <li><strong>Classement historique :</strong> conservé tant que votre compte existe.</li>
       <li><strong>Journaux d'erreurs du serveur :</strong> lorsque le serveur rejette un score, le journal (avec le motif et votre identifiant anonyme de joueur) est automatiquement supprimé après 7 jours.</li>
+      <li><strong>Registre des achats pour les remboursements :</strong> tant que votre compte existe. Il est entièrement supprimé (y compris la liste interne qui le relie à votre compte) lorsque vous utilisez <strong>Supprimer mon compte et mes données</strong>.</li>
       <li><strong>Google et Unity :</strong> conservent les données techniques, publicitaires et d'achat pendant les durées prévues par leurs propres politiques et par la loi.</li>
     </ul>
 
@@ -585,7 +618,7 @@ window.LEGAL_I18N.fr = {
     <ul>
       <li><strong>Exécution du service demandé :</strong> compte anonyme, sauvegarde cloud de la progression, code de récupération, classement du mode infini, validation des résultats et livraison ou restauration des achats.</li>
       <li><strong>Consentement :</strong> publicités personnalisées pour les majeurs (gérées via Google UMP et révocables à tout moment) et connexion facultative à Google Play Jeux pour les plus de 18 ans.</li>
-      <li><strong>Intérêt légitime :</strong> sécurité du serveur, lutte contre la triche et prévention de la fraude technique.</li>
+      <li><strong>Intérêt légitime :</strong> sécurité du serveur, lutte contre la triche, prévention de la fraude technique et prévention de la fraude aux achats (retirer ce qu'un achat a donné si Google le rembourse, section 7).</li>
       <li><strong>Respect d'obligations légales :</strong> protection renforcée des mineurs (écran d'âge neutre) et traitement de vos demandes d'exercice de droits.</li>
     </ul>
 
@@ -610,7 +643,7 @@ window.LEGAL_I18N.ja = {
   title: "プライバシーポリシー — Immuno Frontline",
   html: `
     <h1>Immuno Frontline プライバシーポリシー</h1>
-    <p class="meta">最終更新日：2026年12月1日</p>
+    <p class="meta">最終更新日：2026年12月5日</p>
 
     <p>本ポリシーは、<strong>DonP</strong>（以下「当社」）が提供する Android 向け免疫系教育タワーディフェンスゲーム <strong>Immuno Frontline</strong>（以下「本ゲーム」）においてどのような情報を取り扱うかを説明します。本ゲームは全年齢向けであり未成年者もプレイする可能性があるため、収集する情報を必要最小限にとどめる設計としています。</p>
 
@@ -642,7 +675,7 @@ window.LEGAL_I18N.ja = {
     <h2>3. 端末内に保存されるデータ</h2>
     <p>ゲームの動作のため、お使いの端末に以下を保存します：</p>
     <ul>
-      <li><strong>進行状況：</strong>解放済みステージ、星、DNA（ゲーム内の無料通貨）、ラボの強化、スキルランク、救急キット、各ステージのタワー編成、マスタータワー、購入済みプレミアムタワー、実績、エンドレスモード最高記録、既読の演出・コミック・お知らせカード、ラボのターンタイマー。</li>
+      <li><strong>進行状況：</strong>解放済みステージ、星、DNA（ゲーム内の無料通貨）、ラボの強化、スキルランク、救急キット、各ステージのタワー編成、マスタータワー、購入済みプレミアムタワー、実績、インキュベーターとメモリーの殿堂（育てた細胞とその名前。名前はゲームが自動で付けるもので、お客様が文字を入力することはありません）、エンドレスモード最高記録、既読の演出・コミック・お知らせカード、ラボのターンタイマー。</li>
       <li><strong>設定：</strong>言語、BGM・効果音の音量、アクセシビリティ（色覚サポート、文字サイズ、動きを減らす）、フレームレート（30 または 60 FPS）、広告のプライバシー設定。</li>
       <li><strong>生年</strong>（または「回答しない」）。第4項参照。</li>
       <li><strong>ランキングのニックネーム</strong>（テキストではなく <code>N2_5_427</code> のようなコード形式で保存）。</li>
@@ -699,6 +732,10 @@ window.LEGAL_I18N.ja = {
           <td>ランキング送信時の整合性判定（受理または拒否）。証明書は含まない</td>
           <td>改変されたゲームのコピーや改ざんされた端末からのスコアの公開を防ぐため。</td>
         </tr>
+        <tr>
+          <td>各購入の記録：商品、Google の注文番号、購入状態、および購入レシートの指紋（SHA-256 ハッシュ）。レシートそのものは保存しない</td>
+          <td>Google が払い戻しを行った場合に、その購入で付与されたものを取り除くため（不正防止、第7項）。</td>
+        </tr>
       </table>
     </div>
     <p>通常のインターネット通信と同様、Unity はサービス提供および保護のため接続に関する技術情報（IP アドレス、端末モデル・OS など）を受け取ります。当社はサーバーを広告配信やプロファイリングには使用しません。詳細：<a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity プライバシーポリシー</a>。</p>
@@ -726,6 +763,12 @@ window.LEGAL_I18N.ja = {
 
     <h2>7. アプリ内課金（Google Play）</h2>
     <p>本ゲームは任意のアプリ内課金を提供します：4種類の<strong>プレミアムタワー</strong>（買い切り・永久利用）と、消費型の救急キット補助パック（<strong>クリニカルパック</strong>：内容固定・明確、プレイを通じても無料で入手可能）。最終価格は必ず支払い前に表示されます。サブスクリプション、有料仮想通貨、ガチャ・ルートボックス、有料ランダム報酬はありません。決済は <strong>Google Play</strong> が処理し、当社はカード番号や銀行情報を一切受け取らず保存もしません。当社は購入したタワーやパックの付与、およびプレミアムタワーの<strong>購入を復元</strong>ボタンによる復元のため、Google から購入確認情報（商品、識別子、購入状態）のみを受け取ります（消費型アイテムは使用または消去後に復元されません）。詳細：<a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシーポリシー</a>。</p>
+    <p><strong>Google が購入を払い戻した場合。</strong> 払い戻された購入で付与されたものを取り除けるよう、ゲームサーバーは購入ごとに、サーバーだけが変更できる保護された領域（Cloud Save の保護データ）に、商品、Google の注文番号（<code>orderId</code>）、購入状態、および購入レシートの指紋（SHA-256 ハッシュ）を保存します。レシートそのものは保存しません。また、各購入がどのアカウントのものかを知るため、その指紋とお客様の匿名プレイヤー識別子を結びつける内部リストも保存します。サーバーは1日に数回、払い戻された購入がないか Google に確認します。払い戻しがあった場合：</p>
+    <ul>
+      <li>払い戻された<strong>プレミアムタワー</strong>は使えなくなります。そのタワーで獲得した星や記録はタワーなしで獲得していた状態に戻り、ランキングのスコアもタワーなしの記録に書き換えられます。</li>
+      <li>払い戻された<strong>クリニカルパック</strong>の補助アイテムは救急キットから取り除かれます。すでに使った分は借りとして残り、その後に獲得する同じ種類の補助アイテムで先に返済されます。</li>
+    </ul>
+    <p>解放済みのステージはそのまま遊べ、DNA は減りません。この記録はアカウントが存在する間保持され、<strong>アカウントとデータを削除</strong>ですべて削除されます。</p>
 
     <h2>8. Google Play ゲーム（18歳以上のみ）</h2>
     <p>年齢確認画面で18歳以上であることが確実な方にのみ、設定から <strong>Google Play ゲーム</strong> への接続を提供します。未成年者および年齢未回答の方にはサービス自体を有効化しません。接続した場合：</p>
@@ -755,6 +798,7 @@ window.LEGAL_I18N.ja = {
       <li><strong>週間ランキング：</strong>毎週月曜 00:00（UTC）にリセットされ、前週のスコアは破棄されます（過去の週間順位は保存しません）。アカウントを削除すると、今週および歴代ランキングからスコアが削除されます。</li>
       <li><strong>歴代ランキング：</strong>アカウントが存在する間保持されます。</li>
       <li><strong>サーバーのエラー記録：</strong>サーバーがスコアを拒否した場合、記録（理由と匿名のプレイヤー ID を含む）は 7 日後に自動的に削除されます。</li>
+      <li><strong>払い戻し対応のための購入記録：</strong>アカウントが存在する間。<strong>アカウントとデータを削除</strong>を行うと、アカウントと結びつける内部リストも含めてすべて削除されます。</li>
       <li><strong>Google および Unity：</strong>技術・広告・購入データを各社のポリシーおよび法令の定める期間保持します。</li>
     </ul>
 
@@ -787,7 +831,7 @@ window.LEGAL_I18N.ja = {
     <ul>
       <li><strong>お客様が求めるサービスの履行：</strong>匿名アカウント、クラウドセーブ、復元コード、エンドレスモードランキング、結果検証、購入商品の付与および復元。</li>
       <li><strong>同意：</strong>成人向けパーソナライズ広告（Google UMP で管理し随時撤回可能）および18歳以上向けの任意の Google Play ゲーム連携。</li>
-      <li><strong>正当な利益：</strong>サーバーセキュリティ、チート対策および技術的不正の防止。</li>
+      <li><strong>正当な利益：</strong>サーバーセキュリティ、チート対策、技術的不正の防止、および購入に関する不正の防止（Google が払い戻しを行った場合にその購入で付与されたものを取り除くこと、第7項）。</li>
       <li><strong>法的義務の遵守：</strong>未成年者の保護強化（中立的な年齢確認画面）および権利行使請求への対応。</li>
     </ul>
 
@@ -812,7 +856,7 @@ window.LEGAL_I18N.ko = {
   title: "개인정보 처리방침 — Immuno Frontline",
   html: `
     <h1>Immuno Frontline 개인정보 처리방침</h1>
-    <p class="meta">최종 업데이트: 2026년 12월 1일</p>
+    <p class="meta">최종 업데이트: 2026년 12월 5일</p>
 
     <p>본 방침은 <strong>DonP</strong>(이하 "당사")가 제공하는 Android용 면역 체계 교육 타워 디펜스 게임 <strong>Immuno Frontline</strong>("게임")이 어떤 정보를 사용하는지 설명합니다. 이 게임은 모든 연령대를 위한 게임이며 미성년자도 플레이할 수 있으므로, 수집하는 정보를 최소화하도록 설계되었습니다.</p>
 
@@ -844,7 +888,7 @@ window.LEGAL_I18N.ko = {
     <h2>3. 기기에 저장되는 데이터</h2>
     <p>게임 작동을 위해 기기에 다음 데이터가 저장됩니다:</p>
     <ul>
-      <li><strong>진행 상황:</strong> 잠금 해제된 스테이지, 별, DNA(게임 무료 재화), 연구실 업그레이드, 스킬 등급, 구급함, 스테이지별 타워 편성, 마스터 타워, 구매한 프리미엄 타워, 업적, 무한 모드 최고 기록, 이미 본 컷신·만화·새 소식 카드, 연구실 턴 타이머.</li>
+      <li><strong>진행 상황:</strong> 잠금 해제된 스테이지, 별, DNA(게임 무료 재화), 연구실 업그레이드, 스킬 등급, 구급함, 스테이지별 타워 편성, 마스터 타워, 구매한 프리미엄 타워, 업적, 인큐베이터와 기억의 전당(키우는 세포와 그 이름. 이름은 게임이 자동으로 만들며 이용자가 직접 입력하지 않습니다), 무한 모드 최고 기록, 이미 본 컷신·만화·새 소식 카드, 연구실 턴 타이머.</li>
       <li><strong>설정:</strong> 언어, 음악 및 효과음 볼륨, 접근성(색약 모드, 글자 크기, 모션 줄이기), 프레임(30 또는 60 FPS), 광고 개인정보 선택.</li>
       <li><strong>출생 연도</strong>(또는 "답변하지 않음"), 4항 참조.</li>
       <li><strong>랭킹 닉네임</strong>: 텍스트가 아닌 코드 형태(예: <code>N2_5_427</code>)로 저장.</li>
@@ -901,6 +945,10 @@ window.LEGAL_I18N.ko = {
           <td>랭킹 제출에 대한 무결성 판정(수락 또는 거부), 인증서 제외</td>
           <td>변조된 게임 사본이나 조작된 기기의 점수가 공개되는 것을 막기 위해.</td>
         </tr>
+        <tr>
+          <td>각 구매 기록: 상품, Google 주문 번호, 구매 상태, 구매 영수증의 지문(SHA-256 해시). 영수증 자체는 저장하지 않음</td>
+          <td>Google이 환불한 경우 그 구매로 받은 것을 회수하기 위해(사기 방지, 7항).</td>
+        </tr>
       </table>
     </div>
     <p>모든 인터넷 연결과 마찬가지로 Unity는 서비스 제공 및 보호를 위해 기술적 연결 데이터(IP 주소, 기기 모델 및 OS 등)를 수신합니다. 당사는 서버를 광고나 프로파일링에 사용하지 않습니다. 자세한 정보: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity 개인정보 처리방침</a>.</p>
@@ -928,6 +976,12 @@ window.LEGAL_I18N.ko = {
 
     <h2>7. 인앱 결제 (Google Play)</h2>
     <p>게임은 선택형 인앱 결제를 제공합니다: 4종의 <strong>프리미엄 타워</strong>(각 1회 결제, 영구 소장) 및 소모성 구급함 보조 팩(<strong>클리니컬 팩</strong>: 구성품 고정·명확, 플레이로도 무료 획득 가능). 최종 가격은 결제 전 항상 표시됩니다. 정기 구독, 유료 가상 화폐, 확률형 아이템, 유료 무작위 보상은 없습니다. 결제는 <strong>Google Play</strong>가 처리하며 당사는 카드 번호나 은행 정보를 수신하거나 저장하지 않습니다. 구매한 타워나 팩을 제공하고 영구 프리미엄 타워를 <strong>구매 복원</strong> 버튼으로 복원하기 위해 Google로부터 구매 확인 정보(상품, 식별자, 구매 상태)만 받습니다(소모성 상품은 사용하거나 삭제한 후 복원되지 않음). 자세한 정보: <a href="https://policies.google.com/privacy?hl=ko" target="_blank" rel="noopener">Google 개인정보 처리방침</a>.</p>
+    <p><strong>Google이 구매를 환불한 경우.</strong> 환불된 구매로 받은 것을 회수할 수 있도록, 게임 서버는 구매마다 서버만 변경할 수 있는 보호 영역(Cloud Save 보호 데이터)에 상품, Google 주문 번호(<code>orderId</code>), 구매 상태, 구매 영수증의 지문(SHA-256 해시)을 저장합니다. 영수증 자체는 저장하지 않습니다. 또한 각 구매가 어느 계정의 것인지 알기 위해 그 지문과 이용자의 익명 플레이어 식별자를 연결하는 내부 목록도 저장합니다. 서버는 하루에 여러 번 환불된 구매가 있는지 Google에 확인합니다. 환불된 경우:</p>
+    <ul>
+      <li>환불된 <strong>프리미엄 타워</strong>는 더 이상 이용자의 것이 아닙니다. 그 타워로 얻은 별과 기록은 타워 없이 얻었던 상태로 돌아가고, 랭킹 점수도 타워 없이 다시 기록됩니다.</li>
+      <li>환불된 <strong>클리니컬 팩</strong>의 보조 아이템은 구급함에서 제거됩니다. 이미 사용한 만큼은 빚으로 남으며, 이후 얻는 같은 종류의 보조 아이템으로 먼저 갚게 됩니다.</li>
+    </ul>
+    <p>이미 잠금 해제한 스테이지는 그대로 열려 있고 DNA는 줄어들지 않습니다. 이 기록은 계정이 존재하는 동안 보관되며 <strong>내 계정 및 데이터 삭제</strong>로 모두 삭제됩니다.</p>
 
     <h2>8. Google Play 게임즈 (만 18세 이상 전용)</h2>
     <p>연령 확인 화면에서 만 18세 이상임이 확실한 경우에만 설정에서 <strong>Google Play 게임즈</strong> 연결을 제공합니다. 미성년자와 연령 미응답자에게는 이 서비스 자체가 활성화되지 않습니다. 연결 시:</p>
@@ -957,6 +1011,7 @@ window.LEGAL_I18N.ko = {
       <li><strong>주간 랭킹:</strong> 매주 월요일 00:00(UTC) 초기화되며 지난주 점수는 폐기됩니다(과거 주간 순위는 저장하지 않음). 계정을 삭제하면 이번 주 및 역대 랭킹에서 점수가 제거됩니다.</li>
       <li><strong>역대 랭킹:</strong> 계정이 존재하는 동안 유지됩니다.</li>
       <li><strong>서버 오류 기록:</strong> 서버가 점수를 거부하면 기록(사유와 익명 플레이어 식별자 포함)은 7일 후 자동으로 삭제됩니다.</li>
+      <li><strong>환불 처리를 위한 구매 기록:</strong> 계정이 존재하는 동안. <strong>내 계정 및 데이터 삭제</strong>를 사용하면 계정과 연결하는 내부 목록까지 모두 삭제됩니다.</li>
       <li><strong>Google 및 Unity:</strong> 자체 정책 및 법률이 정한 기간 동안 기술·광고·결제 데이터를 보관합니다.</li>
     </ul>
 
@@ -989,7 +1044,7 @@ window.LEGAL_I18N.ko = {
     <ul>
       <li><strong>요청된 서비스의 이행:</strong> 익명 계정, 클라우드 진행 백업, 복구 코드, 무한 모드 랭킹, 결과 검증 및 구매 항목 제공·복원.</li>
       <li><strong>동의:</strong> 성인 대상 맞춤형 광고(Google UMP로 관리, 언제든 철회 가능) 및 만 18세 이상 선택적 Google Play 게임즈 연결.</li>
-      <li><strong>정당한 이익:</strong> 서버 보안, 부정행위 방지 및 기술적 사기 예방.</li>
+      <li><strong>정당한 이익:</strong> 서버 보안, 부정행위 방지, 기술적 사기 예방 및 구매 관련 사기 예방(Google이 환불한 경우 그 구매로 받은 것을 회수, 7항).</li>
       <li><strong>법적 의무 준수:</strong> 미성년자 보호 강화(중립적 연령 확인 화면) 및 권리 행사 요청 처리.</li>
     </ul>
 
@@ -1014,7 +1069,7 @@ window.LEGAL_I18N.id = {
   title: "Kebijakan Privasi — Immuno Frontline",
   html: `
     <h1>Kebijakan Privasi Immuno Frontline</h1>
-    <p class="meta">Pembaruan terakhir: 1 Desember 2026</p>
+    <p class="meta">Pembaruan terakhir: 5 Desember 2026</p>
 
     <p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh <strong>Immuno Frontline</strong> ("Game"), sebuah game edukasi pertahanan menara tentang sistem kekebalan tubuh untuk Android yang diterbitkan oleh <strong>DonP</strong> (selanjutnya disebut "kami"). Game ini dirancang untuk semua umur dan dapat dimainkan oleh anak di bawah umur, sehingga kami merancangnya untuk mengumpulkan data seminimal mungkin.</p>
 
@@ -1046,7 +1101,7 @@ window.LEGAL_I18N.id = {
     <h2>3. Data yang disimpan di ponsel Anda</h2>
     <p>Agar berfungsi, Game menyimpan di perangkat Anda:</p>
     <ul>
-      <li><strong>Progres:</strong> level terbuka, bintang, DNA (mata uang gratis dalam Game), peningkatan Laboratorium, peringkat kemampuan, kotak P3K, susunan menara yang dipilih di tiap level, menara master, menara premium yang dibeli, pencapaian, rekor mode tanpa batas, adegan, komik dan kartu berita yang sudah dilihat, serta pengatur waktu giliran Laboratorium.</li>
+      <li><strong>Progres:</strong> level terbuka, bintang, DNA (mata uang gratis dalam Game), peningkatan Laboratorium, peringkat kemampuan, kotak P3K, susunan menara yang dipilih di tiap level, menara master, menara premium yang dibeli, pencapaian, Inkubator dan Aula kenangan (sel yang Anda rawat dan namanya, yang dibuat otomatis oleh Game: Anda tidak mengetik apa pun), rekor mode tanpa batas, adegan, komik dan kartu berita yang sudah dilihat, serta pengatur waktu giliran Laboratorium.</li>
       <li><strong>Pengaturan:</strong> bahasa, volume musik dan efek suara, aksesibilitas (mode buta warna, ukuran teks, kurangi gerakan), kelancaran (30 atau 60 FPS), serta pilihan privasi iklan Anda.</li>
       <li><strong>Tahun lahir</strong> (atau "Lebih memilih tidak menjawab"), lihat bagian 4.</li>
       <li><strong>Nama panggilan papan peringkat</strong>, disimpan sebagai kode (misalnya <code>N2_5_427</code>) dan bukan teks.</li>
@@ -1103,6 +1158,10 @@ window.LEGAL_I18N.id = {
           <td>Putusan integritas untuk pengiriman ke peringkat (diterima atau ditolak), tanpa sertifikat</td>
           <td>Mencegah skor dari salinan Game yang dimodifikasi atau ponsel yang dimanipulasi dipublikasikan.</td>
         </tr>
+        <tr>
+          <td>Catatan setiap pembelian: produk, nomor pesanan Google, status pembelian, dan sidik (hash SHA-256) dari bukti pembelian, tidak pernah bukti pembelian itu sendiri</td>
+          <td>Menarik kembali apa yang diberikan pembelian jika Google mengembalikan dananya (pencegahan penipuan, bagian 7).</td>
+        </tr>
       </table>
     </div>
     <p>Sebagaimana koneksi internet lainnya, Unity juga menerima data teknis koneksi (seperti alamat IP, model perangkat, dan sistem operasi) untuk menyediakan serta melindungi layanan. Kami tidak menggunakan server untuk menayangkan iklan atau membuat profil. Informasi lebih lanjut: <a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">kebijakan privasi Unity</a>.</p>
@@ -1130,6 +1189,12 @@ window.LEGAL_I18N.id = {
 
     <h2>7. Pembelian dalam aplikasi (Google Play)</h2>
     <p>Game menawarkan pembelian dalam aplikasi opsional: empat <strong>menara premium</strong> (masing-masing pembayaran satu kali dan permanen) serta satu paket habis pakai bantuan kotak P3K (<strong>Paket Klinis</strong>, dengan isi pasti dan tetap; bantuannya juga bisa didapat gratis dengan bermain). Harga akhir selalu ditampilkan sebelum membayar. Tidak ada langganan, mata uang virtual berbayar, kotak jarahan (loot box), atau hadiah acak berbayar. Pembelian diproses oleh <strong>Google Play</strong>: kami tidak pernah menerima maupun menyimpan nomor kartu atau data perbankan Anda. Kami menerima konfirmasi pembelian dari Google (produk, pengenal, dan status) untuk menyerahkan menara atau paket yang dibeli serta, untuk menara premium permanen, memulihkannya lewat tombol <strong>Pulihkan pembelian</strong> (pembelian habis pakai tidak dipulihkan setelah digunakan atau dihapus). Informasi lebih lanjut: <a href="https://policies.google.com/privacy?hl=id" target="_blank" rel="noopener">kebijakan privasi Google</a>.</p>
+    <p><strong>Jika Google mengembalikan dana suatu pembelian.</strong> Agar dapat menarik kembali apa yang diberikan pembelian yang dananya dikembalikan, server Game menyimpan untuk setiap pembelian, di area terlindungi yang hanya bisa diubah oleh server (data terlindungi Cloud Save): produk, nomor pesanan Google (<code>orderId</code>), status pembelian, dan sidik (hash SHA-256) dari bukti pembelian, tidak pernah bukti pembelian itu sendiri. Server juga menyimpan daftar internal yang menghubungkan sidik tersebut dengan pengenal pemain anonim Anda, untuk mengetahui pembelian itu milik akun mana. Beberapa kali sehari server menanyakan kepada Google apakah ada pembelian yang dananya dikembalikan. Jika ada:</p>
+    <ul>
+      <li><strong>menara premium</strong> yang dananya dikembalikan tidak lagi menjadi milik Anda: bintang dan rekor yang Anda raih dengannya kembali ke yang Anda miliki tanpanya, dan skor Anda di papan peringkat ditulis ulang tanpanya;</li>
+      <li><strong>Paket Klinis</strong> yang dananya dikembalikan menghapus bantuannya dari kotak P3K; jika Anda sudah memakai sebagian, jumlah itu menjadi utang, dan bantuan jenis yang sama yang Anda dapatkan berikutnya melunasinya lebih dulu.</li>
+    </ul>
+    <p>Level yang sudah terbuka tetap terbuka dan Anda tidak kehilangan DNA. Catatan ini disimpan selama akun Anda ada dan dihapus seluruhnya dengan <strong>Hapus akun dan data saya</strong>.</p>
 
     <h2>8. Google Play Games (khusus dewasa 18+)</h2>
     <p>Jika layar usia memastikan Anda berusia di atas 18 tahun, Game menawarkan koneksi ke <strong>Google Play Games</strong> dari Pengaturan. Bagi anak di bawah umur dan siapa pun yang tidak menyebutkan usianya, Game bahkan tidak mengaktifkan layanan ini. Jika Anda terhubung:</p>
@@ -1159,6 +1224,7 @@ window.LEGAL_I18N.id = {
       <li><strong>Papan peringkat mingguan:</strong> direset setiap Senin pukul 00:00 (UTC) dan skor minggu yang berakhir dibuang: kami tidak menyimpan peringkat minggu-minggu sebelumnya. Menghapus akun akan menghapus skor Anda dari papan peringkat minggu berjalan dan sepanjang masa.</li>
       <li><strong>Papan peringkat sepanjang masa:</strong> disimpan selama akun Anda ada.</li>
       <li><strong>Catatan kesalahan server:</strong> saat server menolak skor, catatan (dengan alasan dan pengenal pemain anonim Anda) dihapus otomatis setelah 7 hari.</li>
+      <li><strong>Catatan pembelian untuk pengembalian dana:</strong> selama akun Anda ada. Dihapus seluruhnya (termasuk daftar internal yang menghubungkannya dengan akun Anda) saat Anda menggunakan <strong>Hapus akun dan data saya</strong>.</li>
       <li><strong>Google dan Unity:</strong> menyimpan data teknis, iklan, dan pembelian selama jangka waktu yang ditetapkan kebijakan mereka dan peraturan perundang-undangan.</li>
     </ul>
 
@@ -1191,7 +1257,7 @@ window.LEGAL_I18N.id = {
     <ul>
       <li><strong>Pelaksanaan layanan yang Anda minta:</strong> akun anonim, cadangan progres cloud, kode pemulihan, papan peringkat mode tanpa batas, validasi hasil, serta pengiriman atau pemulihan pembelian.</li>
       <li><strong>Persetujuan:</strong> iklan dipersonalisasi bagi orang dewasa (dikelola melalui Google UMP dan dapat dicabut kapan saja) serta koneksi opsional ke Google Play Games bagi usia di atas 18 tahun.</li>
-      <li><strong>Kepentingan sah:</strong> keamanan server, pencegahan kecurangan, dan pencegahan penipuan teknis.</li>
+      <li><strong>Kepentingan sah:</strong> keamanan server, pencegahan kecurangan, pencegahan penipuan teknis, dan pencegahan penipuan pembelian (menarik kembali apa yang diberikan pembelian jika Google mengembalikan dananya, bagian 7).</li>
       <li><strong>Kepatuhan terhadap kewajiban hukum:</strong> perlindungan lebih ketat bagi anak di bawah umur (layar usia netral) dan penanganan permintaan hak Anda.</li>
     </ul>
 
