@@ -4,7 +4,7 @@ window.LEGAL_I18N.en = {
   title: "Privacy Policy — Immuno Frontline",
   html: `
     <h1>Immuno Frontline Privacy Policy</h1>
-    <p class="meta">Last updated: December 5, 2026</p>
+    <p class="meta">Last updated: December 9, 2026</p>
 
     <p>This policy explains what information <strong>Immuno Frontline</strong> (the "Game"), an educational tower defense game about the immune system for Android published by <strong>DonP</strong> ("we", "us"), uses. The Game is designed for all ages and may be played by minors, so we built it to collect as little data as possible.</p>
 
@@ -95,7 +95,7 @@ window.LEGAL_I18N.en = {
         </tr>
         <tr>
           <td>Record of each purchase: product, Google order number, purchase status, and a fingerprint (SHA-256 hash) of the purchase receipt, never the receipt itself</td>
-          <td>Take back what a purchase gave if Google refunds it (fraud prevention, section 7).</td>
+          <td>Take back what a purchase gave if Google refunds it (fraud prevention) and give you your premium towers on your other devices with the same Game account (section 7).</td>
         </tr>
       </table>
     </div>
@@ -129,6 +129,7 @@ window.LEGAL_I18N.en = {
       <li>a refunded <strong>premium tower</strong> is no longer yours: the stars and records you earned with it go back to what you had without it, and your leaderboard score is rewritten without it;</li>
       <li>a refunded <strong>Clinical Pack</strong> removes its aids from the medkit; if you already used some, they become a debt, and the next aids of that kind you earn pay it off first.</li>
     </ul>
+    <p><strong>Your purchases on several devices.</strong> If you play on more than one device with the same Game account, the Game reads that protected record to give you your premium towers on the others too, without waiting for Google Play to show them on each one. So that a Clinical Pack is not lost when you switch devices, the progress backup also keeps a short fingerprint (hash) of each pack delivered, never the purchase receipt.</p>
     <p>Levels you already unlocked stay unlocked and you do not lose DNA. This record is kept for as long as your account exists and is fully deleted with <strong>Delete my account and data</strong>.</p>
 
     <h2>8. Google Play Games (adults 18+ only)</h2>
@@ -217,7 +218,7 @@ window.LEGAL_I18N.pt = {
   title: "Política de Privacidade — Immuno Frontline",
   html: `
     <h1>Política de Privacidade de Immuno Frontline</h1>
-    <p class="meta">Última atualização: 5 de dezembro de 2026</p>
+    <p class="meta">Última atualização: 9 de dezembro de 2026</p>
 
     <p>Esta política explica quais informações o <strong>Immuno Frontline</strong> (o "Jogo"), um jogo educativo de defesa de torres sobre o sistema imunológico para Android, publicado por <strong>DonP</strong> (doravante, "nós"), utiliza. O Jogo foi pensado para todas as idades e pode ser usado por menores, por isso o projetamos para coletar o mínimo possível.</p>
 
@@ -308,7 +309,7 @@ window.LEGAL_I18N.pt = {
         </tr>
         <tr>
           <td>Registro de cada compra: produto, número do pedido do Google, status da compra e uma impressão digital (resumo SHA-256) do comprovante de compra, nunca o comprovante em si</td>
-          <td>Retirar o que a compra deu se o Google devolver o dinheiro dela (prevenção de fraude, seção 7).</td>
+          <td>Retirar o que a compra deu se o Google devolver o dinheiro dela (prevenção de fraude) e entregar suas torres premium nos seus outros dispositivos com a mesma conta do Jogo (seção 7).</td>
         </tr>
       </table>
     </div>
@@ -342,6 +343,7 @@ window.LEGAL_I18N.pt = {
       <li>uma <strong>torre premium</strong> reembolsada deixa de ser sua: as estrelas e os recordes que você conseguiu com ela voltam aos que você tinha sem ela, e sua pontuação no ranking é reescrita sem ela;</li>
       <li>um <strong>Pack clínico</strong> reembolsado tira as ajudas dele do kit médico; se você já usou algumas, elas viram uma dívida, e as próximas ajudas desse tipo que você ganhar pagam essa dívida primeiro.</li>
     </ul>
+    <p><strong>Suas compras em vários dispositivos.</strong> Se você joga em mais de um dispositivo com a mesma conta do Jogo, o Jogo lê esse registro protegido para entregar suas torres premium também nos outros, sem esperar que o Google Play as mostre em cada um. Para que um Pack clínico não se perca ao trocar de dispositivo, a cópia do progresso também guarda uma impressão digital curta (resumo) de cada pack entregue, nunca o comprovante de compra.</p>
     <p>As fases que você já desbloqueou continuam abertas e você não perde DNA. Esse registro é guardado enquanto sua conta existir e é apagado por completo com <strong>Excluir minha conta e dados</strong>.</p>
 
     <h2>8. Google Play Games (apenas maiores de 18)</h2>
@@ -430,7 +432,7 @@ window.LEGAL_I18N.fr = {
   title: "Politique de confidentialité — Immuno Frontline",
   html: `
     <h1>Politique de confidentialité d'Immuno Frontline</h1>
-    <p class="meta">Dernière mise à jour : 5 décembre 2026</p>
+    <p class="meta">Dernière mise à jour : 9 décembre 2026</p>
 
     <p>Cette politique explique quelles informations utilise <strong>Immuno Frontline</strong> (le « Jeu »), un jeu éducatif de tower defense sur le système immunitaire pour Android publié par <strong>DonP</strong> (ci-après « nous »). Le Jeu est conçu pour tous les âges et peut être utilisé par des mineurs ; nous l'avons donc conçu pour recueillir le moins de données possible.</p>
 
@@ -521,7 +523,7 @@ window.LEGAL_I18N.fr = {
         </tr>
         <tr>
           <td>Registre de chaque achat : produit, numéro de commande Google, statut de l'achat et une empreinte (hachage SHA-256) du justificatif d'achat, jamais le justificatif lui-même</td>
-          <td>Retirer ce qu'un achat a donné si Google le rembourse (prévention de la fraude, section 7).</td>
+          <td>Retirer ce qu'un achat a donné si Google le rembourse (prévention de la fraude) et vous donner vos tours premium sur vos autres appareils avec le même compte du Jeu (section 7).</td>
         </tr>
       </table>
     </div>
@@ -555,6 +557,7 @@ window.LEGAL_I18N.fr = {
       <li>une <strong>tour premium</strong> remboursée ne vous appartient plus : les étoiles et les records obtenus avec elle reviennent à ceux que vous aviez sans elle, et votre score au classement est réécrit sans elle ;</li>
       <li>un <strong>Pack clinique</strong> remboursé retire ses aides de la trousse médicale ; si vous en avez déjà utilisé, elles deviennent une dette, et les prochaines aides de ce type que vous gagnez servent d'abord à la rembourser.</li>
     </ul>
+    <p><strong>Vos achats sur plusieurs appareils.</strong> Si vous jouez sur plusieurs appareils avec le même compte du Jeu, le Jeu lit ce registre protégé pour vous donner vos tours premium sur les autres aussi, sans attendre que Google Play les affiche sur chacun. Pour qu'un Pack clinique ne soit pas perdu quand vous changez d'appareil, la sauvegarde de votre progression garde aussi une courte empreinte (hachage) de chaque pack livré, jamais le justificatif d'achat.</p>
     <p>Les niveaux déjà débloqués restent ouverts et vous ne perdez pas d'ADN. Ce registre est conservé tant que votre compte existe et il est entièrement supprimé avec <strong>Supprimer mon compte et mes données</strong>.</p>
 
     <h2>8. Google Play Jeux (adultes de plus de 18 ans uniquement)</h2>
@@ -643,7 +646,7 @@ window.LEGAL_I18N.ja = {
   title: "プライバシーポリシー — Immuno Frontline",
   html: `
     <h1>Immuno Frontline プライバシーポリシー</h1>
-    <p class="meta">最終更新日：2026年12月5日</p>
+    <p class="meta">最終更新日：2026年12月9日</p>
 
     <p>本ポリシーは、<strong>DonP</strong>（以下「当社」）が提供する Android 向け免疫系教育タワーディフェンスゲーム <strong>Immuno Frontline</strong>（以下「本ゲーム」）においてどのような情報を取り扱うかを説明します。本ゲームは全年齢向けであり未成年者もプレイする可能性があるため、収集する情報を必要最小限にとどめる設計としています。</p>
 
@@ -734,7 +737,7 @@ window.LEGAL_I18N.ja = {
         </tr>
         <tr>
           <td>各購入の記録：商品、Google の注文番号、購入状態、および購入レシートの指紋（SHA-256 ハッシュ）。レシートそのものは保存しない</td>
-          <td>Google が払い戻しを行った場合に、その購入で付与されたものを取り除くため（不正防止、第7項）。</td>
+          <td>Google が払い戻しを行った場合に、その購入で付与されたものを取り除くため（不正防止）、および同じゲームアカウントを使うほかの端末でもプレミアムタワーを使えるようにするため（第7項）。</td>
         </tr>
       </table>
     </div>
@@ -768,6 +771,7 @@ window.LEGAL_I18N.ja = {
       <li>払い戻された<strong>プレミアムタワー</strong>は使えなくなります。そのタワーで獲得した星や記録はタワーなしで獲得していた状態に戻り、ランキングのスコアもタワーなしの記録に書き換えられます。</li>
       <li>払い戻された<strong>クリニカルパック</strong>の補助アイテムは救急キットから取り除かれます。すでに使った分は借りとして残り、その後に獲得する同じ種類の補助アイテムで先に返済されます。</li>
     </ul>
+    <p><strong>複数の端末での購入。</strong>同じゲームアカウントで複数の端末からプレイする場合、本ゲームはこの保護された記録を読み取り、Google Play が各端末に表示するのを待たずに、ほかの端末でもプレミアムタワーを使えるようにします。また、端末を替えてもクリニカルパックが失われないよう、進行状況のバックアップには、受け取った各パックの短い指紋（ハッシュ）も保存します。購入レシートそのものは保存しません。</p>
     <p>解放済みのステージはそのまま遊べ、DNA は減りません。この記録はアカウントが存在する間保持され、<strong>アカウントとデータを削除</strong>ですべて削除されます。</p>
 
     <h2>8. Google Play ゲーム（18歳以上のみ）</h2>
@@ -856,7 +860,7 @@ window.LEGAL_I18N.ko = {
   title: "개인정보 처리방침 — Immuno Frontline",
   html: `
     <h1>Immuno Frontline 개인정보 처리방침</h1>
-    <p class="meta">최종 업데이트: 2026년 12월 5일</p>
+    <p class="meta">최종 업데이트: 2026년 12월 9일</p>
 
     <p>본 방침은 <strong>DonP</strong>(이하 "당사")가 제공하는 Android용 면역 체계 교육 타워 디펜스 게임 <strong>Immuno Frontline</strong>("게임")이 어떤 정보를 사용하는지 설명합니다. 이 게임은 모든 연령대를 위한 게임이며 미성년자도 플레이할 수 있으므로, 수집하는 정보를 최소화하도록 설계되었습니다.</p>
 
@@ -947,7 +951,7 @@ window.LEGAL_I18N.ko = {
         </tr>
         <tr>
           <td>각 구매 기록: 상품, Google 주문 번호, 구매 상태, 구매 영수증의 지문(SHA-256 해시). 영수증 자체는 저장하지 않음</td>
-          <td>Google이 환불한 경우 그 구매로 받은 것을 회수하기 위해(사기 방지, 7항).</td>
+          <td>Google이 환불한 경우 그 구매로 받은 것을 회수하고(사기 방지), 같은 게임 계정을 쓰는 다른 기기에서도 프리미엄 타워를 받을 수 있게 하기 위해(7항).</td>
         </tr>
       </table>
     </div>
@@ -981,6 +985,7 @@ window.LEGAL_I18N.ko = {
       <li>환불된 <strong>프리미엄 타워</strong>는 더 이상 이용자의 것이 아닙니다. 그 타워로 얻은 별과 기록은 타워 없이 얻었던 상태로 돌아가고, 랭킹 점수도 타워 없이 다시 기록됩니다.</li>
       <li>환불된 <strong>클리니컬 팩</strong>의 보조 아이템은 구급함에서 제거됩니다. 이미 사용한 만큼은 빚으로 남으며, 이후 얻는 같은 종류의 보조 아이템으로 먼저 갚게 됩니다.</li>
     </ul>
+    <p><strong>여러 기기에서의 구매.</strong> 같은 게임 계정으로 여러 기기에서 플레이하면, 게임은 이 보호된 기록을 읽어 Google Play가 각 기기에 표시할 때까지 기다리지 않고 다른 기기에서도 프리미엄 타워를 지급합니다. 기기를 바꿔도 클리니컬 팩이 사라지지 않도록, 진행 상황 백업에는 지급된 각 팩의 짧은 지문(해시)도 저장됩니다. 구매 영수증 자체는 저장하지 않습니다.</p>
     <p>이미 잠금 해제한 스테이지는 그대로 열려 있고 DNA는 줄어들지 않습니다. 이 기록은 계정이 존재하는 동안 보관되며 <strong>내 계정 및 데이터 삭제</strong>로 모두 삭제됩니다.</p>
 
     <h2>8. Google Play 게임즈 (만 18세 이상 전용)</h2>
@@ -1069,7 +1074,7 @@ window.LEGAL_I18N.id = {
   title: "Kebijakan Privasi — Immuno Frontline",
   html: `
     <h1>Kebijakan Privasi Immuno Frontline</h1>
-    <p class="meta">Pembaruan terakhir: 5 Desember 2026</p>
+    <p class="meta">Pembaruan terakhir: 9 Desember 2026</p>
 
     <p>Kebijakan ini menjelaskan informasi apa yang digunakan oleh <strong>Immuno Frontline</strong> ("Game"), sebuah game edukasi pertahanan menara tentang sistem kekebalan tubuh untuk Android yang diterbitkan oleh <strong>DonP</strong> (selanjutnya disebut "kami"). Game ini dirancang untuk semua umur dan dapat dimainkan oleh anak di bawah umur, sehingga kami merancangnya untuk mengumpulkan data seminimal mungkin.</p>
 
@@ -1160,7 +1165,7 @@ window.LEGAL_I18N.id = {
         </tr>
         <tr>
           <td>Catatan setiap pembelian: produk, nomor pesanan Google, status pembelian, dan sidik (hash SHA-256) dari bukti pembelian, tidak pernah bukti pembelian itu sendiri</td>
-          <td>Menarik kembali apa yang diberikan pembelian jika Google mengembalikan dananya (pencegahan penipuan, bagian 7).</td>
+          <td>Menarik kembali apa yang diberikan pembelian jika Google mengembalikan dananya (pencegahan penipuan) dan memberikan menara premium Anda di perangkat lain dengan akun Game yang sama (bagian 7).</td>
         </tr>
       </table>
     </div>
@@ -1194,6 +1199,7 @@ window.LEGAL_I18N.id = {
       <li><strong>menara premium</strong> yang dananya dikembalikan tidak lagi menjadi milik Anda: bintang dan rekor yang Anda raih dengannya kembali ke yang Anda miliki tanpanya, dan skor Anda di papan peringkat ditulis ulang tanpanya;</li>
       <li><strong>Paket Klinis</strong> yang dananya dikembalikan menghapus bantuannya dari kotak P3K; jika Anda sudah memakai sebagian, jumlah itu menjadi utang, dan bantuan jenis yang sama yang Anda dapatkan berikutnya melunasinya lebih dulu.</li>
     </ul>
+    <p><strong>Pembelian Anda di beberapa perangkat.</strong> Jika Anda bermain di lebih dari satu perangkat dengan akun Game yang sama, Game membaca catatan terlindungi tersebut untuk memberikan menara premium Anda di perangkat lain juga, tanpa menunggu Google Play menampilkannya di setiap perangkat. Agar Paket Klinis tidak hilang saat Anda berganti perangkat, cadangan progres juga menyimpan sidik singkat (hash) dari setiap paket yang diberikan, tidak pernah bukti pembelian.</p>
     <p>Level yang sudah terbuka tetap terbuka dan Anda tidak kehilangan DNA. Catatan ini disimpan selama akun Anda ada dan dihapus seluruhnya dengan <strong>Hapus akun dan data saya</strong>.</p>
 
     <h2>8. Google Play Games (khusus dewasa 18+)</h2>
