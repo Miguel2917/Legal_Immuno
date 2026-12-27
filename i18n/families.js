@@ -3,7 +3,7 @@ window.LEGAL_I18N = {
     title: "Notice for Families — Immuno Frontline",
     html: `
   <h1>Notice for Families</h1>
-  <p class="meta">Immuno Frontline · Last updated: November 26, 2026</p>
+  <p class="meta">Immuno Frontline · Last updated: December 27, 2026</p>
 
   <p>Immuno Frontline is an educational game about the immune system, and we know children and teenagers play it. This page explains in plain language to parents, guardians, and teachers how we designed the Game to be safe for them. The full explanation is in the <a href="index.html">Privacy Policy</a>.</p>
 
@@ -23,25 +23,26 @@ window.LEGAL_I18N = {
   <p>The first time the Game opens, it asks for the birth year, with a "Prefer not to say" option. It does not suggest any answer and cannot be changed later in Settings, so a minor cannot simply change it to appear older. If someone chooses "Prefer not to say", the Game treats them as a minor. That answer is used solely to choose the type of ads and available services; it is not used for anything else.</p>
   <p>If the wrong year was entered during setup, write to us (section 7) or use <strong>Settings → Privacy &amp; Legal → Delete my account and data</strong> (see the <a href="delete-account.html">deletion page</a>): the Game will reset from scratch and ask for the birth year again (if Android automatic backup is enabled, you can also clear the Game's data in Android Settings).</p>
 
-  <p>On Android the Game also reads the <strong>Google Play age signal</strong> (mandatory in California and Brazil from January 2027, and in other U.S. states). If Google Play indicates the user is a minor, or has an account supervised with Family Link, the Game treats them as a minor even if the birth year says otherwise. Purchases from a supervised account wait for parental approval in Google Play: the Game shows "Purchase on hold" and only delivers it once approved. The signal stays on the phone and is not used for anything else.</p>
+  <p>In the Google Play version, the Game also reads the <strong>Google Play age signal</strong> (mandatory in California and Brazil from January 2027, and in other U.S. states). If Google Play indicates the user is a minor, or has an account supervised with Family Link, the Game treats them as a minor even if the birth year says otherwise. Purchases from a supervised account wait for parental approval in Google Play: the Game shows "Purchase on hold" and only delivers it once approved. The signal stays on the phone and is not used for anything else.</p>
 
   <h2>2. What data is stored for a minor</h2>
   <p>Only what is necessary for the Game to work: an anonymous identifier and game progress (levels, stars, upgrades, achievements, settings, language, and birth year). It is stored on the phone and, when online, a backup copy is kept on the Game server (Unity Gaming Services) so progress is not lost when changing phones. It is not used for advertising, is not sold, and is not shared to build profiles.</p>
   <p>To avoid losing progress when switching phones, the player can create a <strong>recovery code</strong> (<strong>Settings → Backup</strong>). It does not ask for an email, name, or any other personal detail: the Game randomly generates a username and password that only work to sign in to that save. We recommend an adult keep it safe, because anyone with the code can access that Game account; we will never ask for it by message or email. In addition, if the phone has Android backup turned on, Google may save the Game's data to the device's Google account and restore it on reinstall; this is controlled in the phone's backup settings.</p>
 
   <h2>3. Ads</h2>
-  <p>The Game only has rewarded ads: they appear solely when the player taps a button to watch one in exchange for an in-game reward. They never interrupt gameplay unexpectedly. For minors and anyone who does not share their age, Google AdMob ads are requested <strong>tagged as child-directed</strong>, <strong>non-personalized</strong>, and with content <strong>suitable for general audiences</strong>.</p>
+  <p>The Game only has rewarded ads: they appear solely when the player taps a button to watch one in exchange for an in-game reward. They never interrupt gameplay unexpectedly. For minors and anyone who does not share their age, Google AdMob ads (on Google Play) and Huawei Petal Ads (on Huawei AppGallery) are requested <strong>tagged as child-directed</strong>, <strong>non-personalized</strong>, and with content <strong>suitable for general audiences</strong>.</p>
 
   <h2>4. Purchases</h2>
-  <p>Available purchases are four premium towers (one-time permanent purchase) and an optional consumable kit of medkit items (Clinical Pack), always with exact contents, no randomness, and the price shown before paying. Both medkit items and the rest of the content can also be earned by playing, except the four premium towers, and the Game's currency (DNA) is always free. Purchases are processed through Google Play, which lets you control them:</p>
+  <p>Available purchases are four premium towers (one-time permanent purchase) and an optional consumable kit of medkit items (Clinical Pack), always with exact contents, no randomness, and the price shown before paying. Both medkit items and the rest of the content can also be earned by playing, except the four premium towers, and the Game's currency (DNA) is always free. Purchases are processed through Google Play or Huawei AppGallery (HUAWEI ID), which let you control them:</p>
   <ul>
     <li>In the Google Play app: <strong>Settings → Authentication → Require authentication for purchases</strong>, so every purchase requires a password or fingerprint.</li>
     <li>With <a href="https://families.google/familylink/" target="_blank" rel="noopener">Google Family Link</a>, to approve your children's purchases and downloads.</li>
+    <li>On Huawei devices (AppGallery / HUAWEI ID): enable payment password or biometric verification under <strong>HUAWEI ID → Payments and purchases</strong> (and device parental controls).</li>
   </ul>
-  <p>If a minor made a purchase without permission, you can request a refund under the <a href="https://support.google.com/googleplay/answer/2479637?hl=en" target="_blank" rel="noopener">Google Play refund policy</a>.</p>
+  <p>If a minor made a purchase without permission, you can request a refund under the <a href="https://support.google.com/googleplay/answer/2479637?hl=en" target="_blank" rel="noopener">Google Play refund policy</a> or the Huawei AppGallery refund policy, depending on the store used.</p>
 
   <h2>5. Google Play Games for adults only</h2>
-  <p>Google Play Games (achievements and cloud saves on a Google account) is not approved for children. Therefore, the Game only offers it to players who entered a birth year on the age screen showing they are certainly over 18; for everyone else, it is not even enabled. Achievements remain available inside the Game for everyone.</p>
+  <p>Google Play Games (achievements and cloud saves on a Google account) is available only on the Google Play version (it does not exist on Huawei AppGallery) and is not approved for children. Therefore, the Game only offers it to players who entered a birth year on the age screen showing they are certainly over 18; for everyone else, it is not even enabled. Achievements remain available inside the Game for everyone.</p>
 
   <h2>6. Educational content</h2>
   <p>The Game explains in a simplified way how the body defends itself against infections. We made it carefully, but it is a game: it is not medical advice and does not replace consulting a healthcare professional.</p>
@@ -60,7 +61,7 @@ window.LEGAL_I18N = {
     title: "Aviso para famílias — Immuno Frontline",
     html: `
   <h1>Aviso para famílias</h1>
-  <p class="meta">Immuno Frontline · Última atualização: 26 de novembro de 2026</p>
+  <p class="meta">Immuno Frontline · Última atualização: 27 de dezembro de 2026</p>
 
   <p>Immuno Frontline é um jogo educativo sobre o sistema imunológico e sabemos que crianças e adolescentes o jogam. Esta página explica a pais, mães, responsáveis e professores, em linguagem simples, como projetamos o Jogo para ser seguro para eles. A explicação completa está na <a href="index.html">Política de Privacidade</a>.</p>
 
@@ -80,25 +81,26 @@ window.LEGAL_I18N = {
   <p>Na primeira vez que o Jogo abre, ele pergunta o ano de nascimento, com a opção "Prefiro não dizer". Não sugere nenhuma resposta e não pode ser alterado depois em Ajustes, para que um menor não consiga "se passar por maior". Se alguém escolher "Prefiro não dizer", o Jogo trata a pessoa como menor. Essa resposta serve apenas para definir o tipo de anúncios e os serviços disponíveis; não é usada para nada mais.</p>
   <p>Se um ano errado foi informado na configuração, escreva para nós (seção 7) ou use <strong>Ajustes → Privacidade e legal → Excluir minha conta e dados</strong> (veja a <a href="delete-account.html">página de exclusão</a>): o Jogo será reiniciado do zero e perguntará o ano de nascimento novamente (se o backup automático do Android estiver ativado, você também pode limpar os dados do Jogo nas configurações do Android).</p>
 
-  <p>No Android o Jogo também lê o <strong>sinal de idade do Google Play</strong> (obrigatório na Califórnia e no Brasil a partir de janeiro de 2027, e em outros estados dos EUA). Se o Google Play indicar que o usuário é menor, ou tem uma conta supervisionada pelo Family Link, o Jogo o trata como menor mesmo que o ano diga outra coisa. As compras de uma conta supervisionada aguardam a aprovação dos pais no Google Play: o Jogo avisa "Compra em espera" e só a entrega se for aprovada. O sinal fica no telefone e não é usado para mais nada.</p>
+  <p>Na versão do Google Play, o Jogo também lê o <strong>sinal de idade do Google Play</strong> (obrigatório na Califórnia e no Brasil a partir de janeiro de 2027, e em outros estados dos EUA). Se o Google Play indicar que o usuário é menor, ou tem uma conta supervisionada pelo Family Link, o Jogo o trata como menor mesmo que o ano diga outra coisa. As compras de uma conta supervisionada aguardam a aprovação dos pais no Google Play: o Jogo avisa "Compra em espera" e só a entrega se for aprovada. O sinal fica no telefone e não é usado para mais nada.</p>
 
   <h2>2. Quais dados são guardados de um menor</h2>
   <p>Apenas os necessários para o Jogo funcionar: um identificador anônimo e o progresso da partida (fases, estrelas, melhorias, conquistas, ajustes, idioma e ano de nascimento). Eles ficam no telefone e, com conexão, uma cópia no servidor do Jogo (Unity Gaming Services) para não perder o progresso ao trocar de aparelho. Não são usados para publicidade, não são vendidos e não são compartilhados para criar perfis.</p>
   <p>Para não perder a partida ao trocar de telefone, o jogador pode criar um <strong>código de recuperação</strong> (<strong>Ajustes → Cópia de segurança</strong>). Ele não pede e-mail, nome nem qualquer outro dado: o Jogo gera aleatoriamente um usuário e uma senha que servem apenas para entrar nessa partida. Recomendamos que um adulto o guarde, pois quem tiver o código pode acessar a conta do Jogo; nunca o pediremos por mensagem ou e-mail. Além disso, se o telefone tiver o backup do Android ativado, o Google pode salvar os dados do Jogo na conta Google do aparelho e restaurá-los ao reinstalar; isso é controlado nas configurações de backup do telefone.</p>
 
   <h2>3. Anúncios</h2>
-  <p>O Jogo tem apenas anúncios premiados: eles só aparecem se o jogador tocar em um botão para assistir em troca de uma recompensa. Nunca interrompem a partida de surpresa. Para menores e para quem não informa a idade, os anúncios do Google AdMob são solicitados <strong>marcados como direcionados a crianças</strong>, <strong>não personalizados</strong> e com conteúdo <strong>adequado para todos os públicos</strong>.</p>
+  <p>O Jogo tem apenas anúncios premiados: eles só aparecem se o jogador tocar em um botão para assistir em troca de uma recompensa. Nunca interrompem a partida de surpresa. Para menores e para quem não informa a idade, os anúncios do Google AdMob (no Google Play) e do Huawei Petal Ads (no Huawei AppGallery) são solicitados <strong>marcados como direcionados a crianças</strong>, <strong>não personalizados</strong> e com conteúdo <strong>adequado para todos os públicos</strong>.</p>
 
   <h2>4. Compras</h2>
-  <p>As compras disponíveis são quatro torres premium (pagamento único e permanente) e um pacote consumível opcional de itens para o kit médico (Pack clínico), sempre com conteúdo exato, sem sorteio e com o preço visível antes de pagar. Tanto os itens do kit médico quanto o restante do conteúdo também podem ser obtidos jogando, exceto as quatro torres premium, e a moeda do Jogo (DNA) é sempre gratuita. As compras são feitas pelo Google Play, que permite controlá-las:</p>
+  <p>As compras disponíveis são quatro torres premium (pagamento único e permanente) e um pacote consumível opcional de itens para o kit médico (Pack clínico), sempre com conteúdo exato, sem sorteio e com o preço visível antes de pagar. Tanto os itens do kit médico quanto o restante do conteúdo também podem ser obtidos jogando, exceto as quatro torres premium, e a moeda do Jogo (DNA) é sempre gratuita. As compras são feitas pelo Google Play ou pelo Huawei AppGallery (HUAWEI ID), que permitem controlá-las:</p>
   <ul>
     <li>No app Google Play: <strong>Configurações → Autenticação → Exigir autenticação para compras</strong>, para que cada compra peça senha ou biometria.</li>
     <li>Com o <a href="https://families.google/familylink/" target="_blank" rel="noopener">Google Family Link</a>, para aprovar as compras e downloads de seus filhos.</li>
+    <li>Em dispositivos Huawei (AppGallery / HUAWEI ID): ative a senha ou verificação biométrica de pagamento em <strong>HUAWEI ID → Pagamentos e compras</strong> (e o controle parental do dispositivo).</li>
   </ul>
-  <p>Se um menor fez uma compra sem permissão, você pode pedir reembolso conforme a <a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR" target="_blank" rel="noopener">política de reembolsos do Google Play</a>.</p>
+  <p>Se um menor fez uma compra sem permissão, você pode pedir reembolso conforme a <a href="https://support.google.com/googleplay/answer/2479637?hl=pt-BR" target="_blank" rel="noopener">política de reembolsos do Google Play</a> ou a política de reembolsos do Huawei AppGallery, conforme a loja utilizada.</p>
 
   <h2>5. Google Play Games apenas para adultos</h2>
-  <p>O Google Play Games (conquistas e jogo salvo na conta Google) não é aprovado para crianças. Por isso, o Jogo só o oferece a quem informou na tela de idade um ano que garante ter mais de 18 anos; para os demais, ele nem sequer é ativado. As conquistas continuam disponíveis dentro do Jogo para todos.</p>
+  <p>O Google Play Games (conquistas e jogo salvo na conta Google) está disponível apenas na versão do Google Play (não existe no Huawei AppGallery) e não é aprovado para crianças. Por isso, o Jogo só o oferece a quem informou na tela de idade um ano que garante ter mais de 18 anos; para os demais, ele nem sequer é ativado. As conquistas continuam disponíveis dentro do Jogo para todos.</p>
 
   <h2>6. Conteúdo educativo</h2>
   <p>O Jogo explica de forma simplificada como o corpo se defende de infecções. Nós o fizemos com cuidado, mas é um jogo: não é aconselhamento médico e não substitui a consulta com um profissional de saúde.</p>
@@ -117,7 +119,7 @@ window.LEGAL_I18N = {
     title: "Avis aux familles — Immuno Frontline",
     html: `
   <h1>Avis aux familles</h1>
-  <p class="meta">Immuno Frontline · Dernière mise à jour : 26 novembre 2026</p>
+  <p class="meta">Immuno Frontline · Dernière mise à jour : 27 décembre 2026</p>
 
   <p>Immuno Frontline est un jeu éducatif sur le système immunitaire et nous savons que des enfants et des adolescents y jouent. Cette page explique simplement aux parents, tuteurs et enseignants comment nous avons conçu le Jeu pour qu'il soit sûr pour eux. L'explication complète figure dans la <a href="index.html">Politique de confidentialité</a>.</p>
 
@@ -137,25 +139,26 @@ window.LEGAL_I18N = {
   <p>À la première ouverture, le Jeu demande l'année de naissance, avec l'option « Je préfère ne pas le dire ». Il ne suggère aucune réponse et ne peut pas être modifié ensuite dans les Paramètres, afin qu'un mineur ne puisse pas se déclarer majeur. Si une personne choisit « Je préfère ne pas le dire », le Jeu la traite comme mineure. Cette réponse sert uniquement à choisir le type de publicités et les services disponibles ; elle n'est utilisée à aucune autre fin.</p>
   <p>Si une mauvaise année a été indiquée lors de la configuration, écrivez-nous (section 7) ou utilisez <strong>Paramètres → Confidentialité et mentions légales → Supprimer mon compte et mes données</strong> (voir la <a href="delete-account.html">page de suppression</a>) : le Jeu repartira de zéro et redemandera l'année de naissance (si la sauvegarde automatique Android est activée, vous pouvez aussi effacer les données du Jeu dans les paramètres d'Android).</p>
 
-  <p>Sur Android, le Jeu lit aussi le <strong>signal d'âge de Google Play</strong> (obligatoire en Californie et au Brésil à partir de janvier 2027, et dans d'autres États américains). Si Google Play indique que l'utilisateur est mineur, ou qu'il a un compte supervisé avec Family Link, le Jeu le traite comme un mineur même si l'année indique autre chose. Les achats d'un compte supervisé attendent l'accord des parents dans Google Play : le Jeu affiche « Achat en attente » et ne le livre qu'une fois approuvé. Le signal reste sur le téléphone et ne sert à rien d'autre.</p>
+  <p>Dans la version Google Play, le Jeu lit aussi le <strong>signal d'âge de Google Play</strong> (obligatoire en Californie et au Brésil à partir de janvier 2027, et dans d'autres États américains). Si Google Play indique que l'utilisateur est mineur, ou qu'il a un compte supervisé avec Family Link, le Jeu le traite comme un mineur même si l'année indique autre chose. Les achats d'un compte supervisé attendent l'accord des parents dans Google Play : le Jeu affiche « Achat en attente » et ne le livre qu'une fois approuvé. Le signal reste sur le téléphone et ne sert à rien d'autre.</p>
 
   <h2>2. Données enregistrées pour un mineur</h2>
   <p>Uniquement ce qui est nécessaire au fonctionnement du Jeu : un identifiant anonyme et la progression de la partie (niveaux, étoiles, améliorations, succès, paramètres, langue et année de naissance). Ces données sont enregistrées sur le téléphone et, lorsqu'une connexion est disponible, copiées sur le serveur du Jeu (Unity Gaming Services) pour éviter toute perte en cas de changement d'appareil. Elles ne sont ni utilisées pour la publicité, ni vendues, ni partagées pour établir des profils.</p>
   <p>Pour ne pas perdre sa partie en changeant de téléphone, le joueur peut créer un <strong>code de récupération</strong> (<strong>Paramètres → Sauvegarde</strong>). Il ne demande ni courriel, ni nom, ni aucune autre donnée : le Jeu génère au hasard un identifiant et un mot de passe servant uniquement à accéder à cette partie. Nous recommandons qu'un adulte le conserve, car toute personne disposant du code peut accéder au compte du Jeu ; nous ne vous le demanderons jamais par message ou courriel. De plus, si la sauvegarde Android est activée sur le téléphone, Google peut enregistrer les données du Jeu sur le compte Google de l'appareil et les restaurer lors d'une réinstallation ; cela se gère dans les paramètres de sauvegarde du téléphone.</p>
 
   <h2>3. Publicités</h2>
-  <p>Le Jeu ne propose que des publicités avec récompense : elles n'apparaissent que si le joueur appuie sur un bouton pour en regarder une en échange d'un bonus. Elles n'interrompent jamais la partie par surprise. Pour les mineurs et les personnes qui n'indiquent pas leur âge, les publicités Google AdMob sont demandées <strong>marquées comme destinées aux enfants</strong>, <strong>non personnalisées</strong> et avec un contenu <strong>adapté à tous les publics</strong>.</p>
+  <p>Le Jeu ne propose que des publicités avec récompense : elles n'apparaissent que si le joueur appuie sur un bouton pour en regarder une en échange d'un bonus. Elles n'interrompent jamais la partie par surprise. Pour les mineurs et les personnes qui n'indiquent pas leur âge, les publicités Google AdMob (sur Google Play) et Huawei Petal Ads (sur Huawei AppGallery) sont demandées <strong>marquées comme destinées aux enfants</strong>, <strong>non personnalisées</strong> et avec un contenu <strong>adapté à tous les publics</strong>.</p>
 
   <h2>4. Achats</h2>
-  <p>Les achats disponibles sont quatre tours premium (paiement unique et permanent) et un pack consommable optionnel d'aides pour la trousse médicale (Pack clinique), toujours avec un contenu exact, sans hasard et avec le prix affiché avant le paiement. Les aides de la trousse médicale et le reste du contenu peuvent aussi être obtenus en jouant, à l'exception des quatre tours premium, et la monnaie du Jeu (l'ADN) est toujours gratuite. Les achats passent par Google Play, qui permet de les contrôler :</p>
+  <p>Les achats disponibles sont quatre tours premium (paiement unique et permanent) et un pack consommable optionnel d'aides pour la trousse médicale (Pack clinique), toujours avec un contenu exact, sans hasard et avec le prix affiché avant le paiement. Les aides de la trousse médicale et le reste du contenu peuvent aussi être obtenus en jouant, à l'exception des quatre tours premium, et la monnaie du Jeu (l'ADN) est toujours gratuite. Les achats passent par Google Play ou Huawei AppGallery (HUAWEI ID), qui permettent de les contrôler :</p>
   <ul>
     <li>Dans l'application Google Play : <strong>Paramètres → Authentification → Exiger l'authentification pour les achats</strong>, afin que chaque achat demande un mot de passe ou une empreinte.</li>
     <li>Avec <a href="https://families.google/familylink/" target="_blank" rel="noopener">Google Family Link</a>, pour approuver les achats et téléchargements de vos enfants.</li>
+    <li>Sur les appareils Huawei (AppGallery / HUAWEI ID) : activez le mot de passe ou la vérification biométrique de paiement dans <strong>HUAWEI ID → Paiements et achats</strong> (et le contrôle parental de l'appareil).</li>
   </ul>
-  <p>Si un mineur a effectué un achat sans autorisation, vous pouvez demander un remboursement selon la <a href="https://support.google.com/googleplay/answer/2479637?hl=fr" target="_blank" rel="noopener">politique de remboursement de Google Play</a>.</p>
+  <p>Si un mineur a effectué un achat sans autorisation, vous pouvez demander un remboursement selon la <a href="https://support.google.com/googleplay/answer/2479637?hl=fr" target="_blank" rel="noopener">politique de remboursement de Google Play</a> ou celle de Huawei AppGallery, selon la boutique utilisée.</p>
 
   <h2>5. Google Play Jeux réservé aux adultes</h2>
-  <p>Google Play Jeux (succès et sauvegardes sur le compte Google) n'est pas approuvé pour les enfants. C'est pourquoi le Jeu ne le propose qu'aux personnes ayant indiqué sur l'écran d'âge une année prouvant qu'elles ont plus de 18 ans ; pour les autres, le service n'est même pas activé. Les succès restent disponibles dans le Jeu pour tout le monde.</p>
+  <p>Google Play Jeux (succès et sauvegardes sur le compte Google) est uniquement disponible sur Google Play (inexistant sur Huawei AppGallery) et n'est pas approuvé pour les enfants. C'est pourquoi le Jeu ne le propose qu'aux personnes ayant indiqué sur l'écran d'âge une année prouvant qu'elles ont plus de 18 ans ; pour les autres, le service n'est même pas activé. Les succès restent disponibles dans le Jeu pour tout le monde.</p>
 
   <h2>6. Contenu éducatif</h2>
   <p>Le Jeu explique de manière simplifiée comment le corps se défend contre les infections. Nous l'avons conçu avec soin, mais cela reste un jeu : ce n'est pas un avis médical et cela ne remplace pas la consultation d'un professionnel de santé.</p>
@@ -174,7 +177,7 @@ window.LEGAL_I18N = {
     title: "保護者・ご家族の方へのお知らせ — Immuno Frontline",
     html: `
   <h1>保護者・ご家族の方へのお知らせ</h1>
-  <p class="meta">Immuno Frontline · 最終更新日：2026年11月26日</p>
+  <p class="meta">Immuno Frontline · 最終更新日：2026年12月27日</p>
 
   <p>Immuno Frontline は免疫のしくみを学べる教育ゲームであり、お子様や未成年の方もプレイすることを想定しています。このページでは、保護者の方や教育関係者の方に向けて、お子様が安心して遊べるよう本ゲームをどのように設計しているかを分かりやすく説明します。詳細は<a href="index.html">プライバシーポリシー</a>をご覧ください。</p>
 
@@ -194,25 +197,26 @@ window.LEGAL_I18N = {
   <p>本ゲームを初めて起動すると、生年を尋ねる画面が表示されます（「回答しない」も選べます）。特定の回答を誘導することはなく、未成年者が後から年齢を変更できないよう、設定画面からは変更できません。「回答しない」を選んだ場合は未成年者として扱われます。この回答は広告の種類と利用可能なサービスを判定するためだけに使われ、他の目的には一切使用しません。</p>
   <p>初期設定で誤った生年を入力してしまった場合は、当社までご連絡いただくか（第7項）、<strong>設定 → プライバシーと法的情報 → アカウントとデータを削除</strong>（<a href="delete-account.html">削除ページ</a>を参照）をご利用ください。ゲームが最初からリセットされ、再度生年を入力できます（Android の自動バックアップが有効な場合は、Android の設定からゲームのデータを消去することもできます）。</p>
 
-  <p>Android では、本ゲームは <strong>Google Play の年齢シグナル</strong>も読み取ります(2027年1月からカリフォルニア州とブラジルで義務化、米国の他の州でも適用)。Google Play が利用者を未成年者と示す場合、またはファミリーリンクで管理されたアカウントの場合、生まれ年の回答にかかわらず本ゲームは未成年者として扱います。管理されたアカウントの購入は Google Play で保護者の承認を待ちます。本ゲームは「購入は保留中」と表示し、承認された場合のみ提供します。シグナルは端末内にとどまり、他の目的には使用されません。</p>
+  <p>Google Play 版では、本ゲームは <strong>Google Play の年齢シグナル</strong>も読み取ります(2027年1月からカリフォルニア州とブラジルで義務化、米国の他の州でも適用)。Google Play が利用者を未成年者と示す場合、またはファミリーリンクで管理されたアカウントの場合、生まれ年の回答にかかわらず本ゲームは未成年者として扱います。管理されたアカウントの購入は Google Play で保護者の承認を待ちます。本ゲームは「購入は保留中」と表示し、承認された場合のみ提供します。シグナルは端末内にとどまり、他の目的には使用されません。</p>
 
   <h2>2. 未成年者について保存されるデータ</h2>
   <p>ゲームの動作に必要な最小限の情報のみを保存します：匿名識別子と進行データ（ステージ、星、強化、実績、設定、言語、生年）。これらは端末に保存され、インターネット接続時は機種変更時のデータ保護のためゲームサーバー（Unity Gaming Services）にもバックアップされます。広告目的での利用、販売、プロファイリングのための共有は行いません。</p>
   <p>機種変更時にデータを引き継ぐため、プレイヤーは<strong>復元コード</strong>（<strong>設定 → バックアップ</strong>）を作成できます。メールアドレスや氏名などの個人情報は不要で、ゲームがそのセーブデータ専用のランダムなユーザー名とパスワードを生成します。コードを知る人はそのゲームアカウントにアクセスできるため、保護者の方が保管することをおすすめします。当社からメッセージやメールでコードをお尋ねすることは決してありません。また、端末で Android のバックアップが有効な場合、Google が端末の Google アカウントにゲームデータを保存し再インストール時に復元することがあります。これは端末のバックアップ設定で管理できます。</p>
 
   <h2>3. 広告</h2>
-  <p>本ゲームの広告はリワード広告のみです。プレイヤーが報酬を得るために自らボタンを押した場合にだけ表示され、プレイ中に突然割り込むことはありません。未成年者および年齢を回答しなかった方には、Google AdMob に対し<strong>子ども向け指定</strong>、<strong>非パーソナライズ</strong>、かつ<strong>全年齢向けコンテンツ</strong>の広告のみをリクエストします。</p>
+  <p>本ゲームの広告はリワード広告のみです。プレイヤーが報酬を得るために自らボタンを押した場合にだけ表示され、プレイ中に突然割り込むことはありません。未成年者および年齢を回答しなかった方には、Google AdMob（Google Play 版）および Huawei Petal Ads（Huawei AppGallery 版）に対し<strong>子ども向け指定</strong>、<strong>非パーソナライズ</strong>、かつ<strong>全年齢向けコンテンツ</strong>の広告のみをリクエストします。</p>
 
   <h2>4. アプリ内課金</h2>
-  <p>購入できるのは、4種類のプレミアムタワー（買い切り・永久利用）と、任意の消費型アイテムパック（クリニカルパック：救急キットの補助アイテム）のみです。いずれも内容が明確でランダム要素はなく、購入前に価格が表示されます。プレミアムタワー以外のすべての要素（救急キットの補助アイテムを含む）はプレイを通じて無料で入手でき、ゲーム内通貨（DNA）は常に無料です。購入は Google Play を通じて処理され、以下のように管理できます：</p>
+  <p>購入できるのは、4種類のプレミアムタワー（買い切り・永久利用）と、任意の消費型アイテムパック（クリニカルパック：救急キットの補助アイテム）のみです。いずれも内容が明確でランダム要素はなく、購入前に価格が表示されます。プレミアムタワー以外のすべての要素（救急キットの補助アイテムを含む）はプレイを通じて無料で入手でき、ゲーム内通貨（DNA）は常に無料です。購入は Google Play または Huawei AppGallery（HUAWEI ID）を通じて処理され、以下のように管理できます：</p>
   <ul>
     <li>Google Play アプリで <strong>設定 → 認証 → 購入時の認証を必要とする</strong> を設定し、購入ごとにパスワードや生体認証を求める。</li>
     <li><a href="https://families.google/familylink/" target="_blank" rel="noopener">Google ファミリー リンク</a>を使い、お子様の購入やダウンロードを承認制にする。</li>
+    <li>Huawei 端末（AppGallery / HUAWEI ID）では、<strong>HUAWEI ID → お支払いと購入</strong> で決済パスワードまたは生体認証（および端末のペアレンタルコントロール）を有効にする。</li>
   </ul>
-  <p>お子様が保護者の許可なく購入してしまった場合は、<a href="https://support.google.com/googleplay/answer/2479637?hl=ja" target="_blank" rel="noopener">Google Play の払い戻しポリシー</a>に従って払い戻しを申請できます。</p>
+  <p>お子様が保護者の許可なく購入してしまった場合は、ご利用のストアに応じて <a href="https://support.google.com/googleplay/answer/2479637?hl=ja" target="_blank" rel="noopener">Google Play の払い戻しポリシー</a> または Huawei AppGallery の払い戻しポリシーに従って払い戻しを申請できます。</p>
 
   <h2>5. Google Play ゲームは成人のみ</h2>
-  <p>Google Play ゲーム（Google アカウントへの実績やセーブデータ保存）は子ども向けサービスとして承認されていません。そのため、年齢確認画面で18歳以上であることが確実な生年を入力した方にのみ提供し、それ以外の方には有効化されません。ゲーム内の実績機能はどなたでもご利用いただけます。</p>
+  <p>Google Play ゲーム（Google アカウントへの実績やセーブデータ保存）は Google Play 版のみで利用可能（Huawei AppGallery 版にはありません）であり、子ども向けサービスとして承認されていません。そのため、年齢確認画面で18歳以上であることが確実な生年を入力した方にのみ提供し、それ以外の方には有効化されません。ゲーム内の実績機能はどなたでもご利用いただけます。</p>
 
   <h2>6. 教育コンテンツについて</h2>
   <p>本ゲームは体が感染症から身を守る仕組みを分かりやすく簡略化して表現しています。丁寧に制作していますが、あくまでゲームであり、医療上の助言ではなく、医師や専門家への相談に代わるものではありません。</p>
@@ -231,7 +235,7 @@ window.LEGAL_I18N = {
     title: "가족 및 보호자 안내 — Immuno Frontline",
     html: `
   <h1>가족 및 보호자 안내</h1>
-  <p class="meta">Immuno Frontline · 최종 업데이트: 2026년 11월 26일</p>
+  <p class="meta">Immuno Frontline · 최종 업데이트: 2026년 12월 27일</p>
 
   <p>Immuno Frontline은 면역 체계를 다루는 교육용 게임으로, 어린이와 청소년도 플레이한다는 점을 잘 알고 있습니다. 이 페이지는 부모님, 보호자 및 교사분들께 아이들이 안전하게 이용할 수 있도록 게임을 어떻게 설계했는지 알기 쉽게 설명합니다. 자세한 내용은 <a href="index.html">개인정보 처리방침</a>에서 확인하실 수 있습니다.</p>
 
@@ -251,25 +255,26 @@ window.LEGAL_I18N = {
   <p>게임을 처음 실행하면 출생 연도를 묻는 화면이 표시되며 "답변하지 않음" 옵션도 제공됩니다. 특정 답변을 유도하지 않으며, 미성년자가 나중에 성인으로 바꾸지 못하도록 설정에서는 변경할 수 없습니다. "답변하지 않음"을 선택한 경우에도 미성년자와 동일하게 보호됩니다. 이 정보는 광고 유형과 이용 가능한 서비스를 결정하는 데에만 사용되며 다른 용도로는 쓰이지 않습니다.</p>
   <p>초기 설정에서 출생 연도를 잘못 입력한 경우, 당사에 이메일로 문의하시거나(7항) <strong>설정 → 개인정보 및 법적 고지 → 내 계정 및 데이터 삭제</strong>(<a href="delete-account.html">삭제 안내 페이지</a> 참조)를 이용해 주세요. 게임이 처음 상태로 초기화되고 출생 연도를 다시 묻게 됩니다(Android 자동 백업이 켜져 있다면 Android 설정에서 게임 데이터도 함께 삭제할 수 있습니다).</p>
 
-  <p>Android에서 게임은 <strong>Google Play 연령 신호</strong>도 읽습니다(2027년 1월부터 캘리포니아와 브라질에서 의무화되며, 미국의 다른 주에도 적용). Google Play가 사용자를 미성년자로 표시하거나 Family Link로 관리되는 계정이면, 출생 연도와 관계없이 게임은 미성년자로 대우합니다. 관리되는 계정의 구매는 Google Play에서 보호자의 승인을 기다리며, 게임은 "구매 대기 중"이라고 알리고 승인된 경우에만 지급합니다. 신호는 휴대전화에만 남고 다른 용도로 사용되지 않습니다.</p>
+  <p>Google Play 버전에서 게임은 <strong>Google Play 연령 신호</strong>도 읽습니다(2027년 1월부터 캘리포니아와 브라질에서 의무화되며, 미국의 다른 주에도 적용). Google Play가 사용자를 미성년자로 표시하거나 Family Link로 관리되는 계정이면, 출생 연도와 관계없이 게임은 미성년자로 대우합니다. 관리되는 계정의 구매는 Google Play에서 보호자의 승인을 기다리며, 게임은 "구매 대기 중"이라고 알리고 승인된 경우에만 지급합니다. 신호는 휴대전화에만 남고 다른 용도로 사용되지 않습니다.</p>
 
   <h2>2. 미성년자에 대해 저장되는 데이터</h2>
   <p>게임 작동에 꼭 필요한 최소한의 데이터만 저장됩니다: 익명 식별자와 게임 진행 정보(스테이지, 별, 업그레이드, 업적, 설정, 언어, 출생 연도). 이 정보는 기기에 저장되며, 인터넷 연결 시 기기 변경에 대비해 게임 서버(Unity Gaming Services)에 백업됩니다. 광고에 사용되거나 판매되지 않으며 프로필 생성을 위해 공유되지 않습니다.</p>
   <p>기기를 바꿀 때 진행 상황을 유지하려면 <strong>복구 코드</strong>(<strong>설정 → 백업</strong>)를 만들 수 있습니다. 이메일이나 이름 같은 개인정보는 요구하지 않으며, 게임이 해당 저장 데이터 전용의 무작위 사용자 이름과 비밀번호를 생성합니다. 코드를 아는 사람은 해당 게임 계정에 접속할 수 있으므로 보호자께서 안전하게 보관하시길 권장합니다. 당사는 메시지나 이메일로 코드를 요구하지 않습니다. 또한 기기에서 Android 백업이 켜져 있는 경우 Google이 기기의 Google 계정에 게임 데이터를 저장하고 재설치 시 복원할 수 있으며, 이는 기기의 백업 설정에서 관리할 수 있습니다.</p>
 
   <h2>3. 광고</h2>
-  <p>이 게임에는 보상형 광고만 있습니다. 플레이어가 보상을 받기 위해 직접 버튼을 눌렀을 때만 표시되며, 플레이 도중 갑자기 방해하지 않습니다. 미성년자와 연령을 밝히지 않은 사용자에게는 Google AdMob에 <strong>아동 대상 지정</strong>, <strong>비맞춤형</strong>, <strong>전체 이용가 콘텐츠</strong> 광고만 요청합니다.</p>
+  <p>이 게임에는 보상형 광고만 있습니다. 플레이어가 보상을 받기 위해 직접 버튼을 눌렀을 때만 표시되며, 플레이 도중 갑자기 방해하지 않습니다. 미성년자와 연령을 밝히지 않은 사용자에게는 Google AdMob(Google Play) 및 Huawei Petal Ads(Huawei AppGallery)에 <strong>아동 대상 지정</strong>, <strong>비맞춤형</strong>, <strong>전체 이용가 콘텐츠</strong> 광고만 요청합니다.</p>
 
   <h2>4. 인앱 결제</h2>
-  <p>구매 가능한 항목은 4종의 프리미엄 타워(1회 결제, 영구 소장)와 선택형 소모품 팩인 구급함 보조 아이템(클리니컬 팩)뿐이며, 모두 구성품이 명확하고 확률 요소가 없으며 결제 전 가격이 표시됩니다. 프리미엄 타워 4종을 제외한 구급함 아이템과 모든 콘텐츠는 플레이로도 무료로 얻을 수 있으며, 게임 화폐(DNA)는 항상 무료입니다. 결제는 Google Play를 통해 처리되며 다음 방법으로 관리할 수 있습니다:</p>
+  <p>구매 가능한 항목은 4종의 프리미엄 타워(1회 결제, 영구 소장)와 선택형 소모품 팩인 구급함 보조 아이템(클리니컬 팩)뿐이며, 모두 구성품이 명확하고 확률 요소가 없으며 결제 전 가격이 표시됩니다. 프리미엄 타워 4종을 제외한 구급함 아이템과 모든 콘텐츠는 플레이로도 무료로 얻을 수 있으며, 게임 화폐(DNA)는 항상 무료입니다. 결제는 Google Play 또는 Huawei AppGallery(HUAWEI ID)를 통해 처리되며 다음 방법으로 관리할 수 있습니다:</p>
   <ul>
     <li>Google Play 앱에서 <strong>설정 → 인증 → 구매 시 인증 필요</strong>를 켜서 결제마다 비밀번호나 생체 인증을 요구합니다.</li>
     <li><a href="https://families.google/familylink/" target="_blank" rel="noopener">Google Family Link</a>를 사용하여 자녀의 구매 및 다운로드를 승인할 수 있습니다.</li>
+    <li>Huawei 기기(AppGallery / HUAWEI ID)에서는 <strong>HUAWEI ID → 결제 및 구매</strong>에서 결제 비밀번호 또는 생체 인증(및 기기 자녀 보호 기능)을 활성화할 수 있습니다.</li>
   </ul>
-  <p>미성년자가 보호자의 허락 없이 결제한 경우 <a href="https://support.google.com/googleplay/answer/2479637?hl=ko" target="_blank" rel="noopener">Google Play 환불 정책</a>에 따라 환불을 요청할 수 있습니다.</p>
+  <p>미성년자가 보호자의 허락 없이 결제한 경우 이용하신 스토어에 따라 <a href="https://support.google.com/googleplay/answer/2479637?hl=ko" target="_blank" rel="noopener">Google Play 환불 정책</a> 또는 Huawei AppGallery 환불 정책에 따라 환불을 요청할 수 있습니다.</p>
 
   <h2>5. Google Play 게임즈는 성인 전용</h2>
-  <p>Google Play 게임즈(Google 계정 업적 및 클라우드 저장)는 아동용으로 승인된 서비스가 아닙니다. 따라서 연령 확인 화면에서 만 18세 이상임이 확실한 출생 연도를 입력한 경우에만 제공되며, 그 외 사용자에게는 아예 활성화되지 않습니다. 게임 내부의 업적은 모든 이용자가 이용할 수 있습니다.</p>
+  <p>Google Play 게임즈(Google 계정 업적 및 클라우드 저장)는 Google Play 버전에서만 제공되며(Huawei AppGallery 버전에는 없음) 아동용으로 승인된 서비스가 아닙니다. 따라서 연령 확인 화면에서 만 18세 이상임이 확실한 출생 연도를 입력한 경우에만 제공되며, 그 외 사용자에게는 아예 활성화되지 않습니다. 게임 내부의 업적은 모든 이용자가 이용할 수 있습니다.</p>
 
   <h2>6. 교육용 콘텐츠</h2>
   <p>이 게임은 우리 몸이 감염으로부터 스스로를 방어하는 방식을 알기 쉽게 단순화하여 설명합니다. 정성을 다해 만들었지만 어디까지나 게임이며, 의학적 조언이 아니므로 의료 전문가와의 상담을 대체하지 않습니다.</p>
@@ -288,7 +293,7 @@ window.LEGAL_I18N = {
     title: "Pemberitahuan untuk Keluarga — Immuno Frontline",
     html: `
   <h1>Pemberitahuan untuk Keluarga</h1>
-  <p class="meta">Immuno Frontline · Pembaruan terakhir: 26 November 2026</p>
+  <p class="meta">Immuno Frontline · Pembaruan terakhir: 27 Desember 2026</p>
 
   <p>Immuno Frontline adalah game edukasi tentang sistem kekebalan tubuh dan kami tahu anak-anak serta remaja memainkannya. Halaman ini menjelaskan dengan bahasa sederhana kepada orang tua, wali, dan guru tentang cara kami merancang Game agar aman bagi mereka. Penjelasan lengkap tersedia di <a href="index.html">Kebijakan Privasi</a>.</p>
 
@@ -308,25 +313,26 @@ window.LEGAL_I18N = {
   <p>Saat pertama kali dibuka, Game menanyakan tahun lahir, dengan pilihan "Lebih memilih tidak menjawab". Layar ini tidak menyarankan jawaban tertentu dan tidak dapat diubah lagi melalui Pengaturan, agar anak di bawah umur tidak dapat mengubahnya menjadi dewasa. Jika seseorang memilih "Lebih memilih tidak menjawab", Game memperlakukannya sebagai anak di bawah umur. Jawaban ini hanya digunakan untuk menentukan jenis iklan dan layanan yang tersedia, dan tidak digunakan untuk hal lain.</p>
   <p>Jika tahun yang dimasukkan saat pengaturan awal keliru, hubungi kami (bagian 7) atau gunakan <strong>Pengaturan → Privasi &amp; Hukum → Hapus akun dan data saya</strong> (lihat <a href="delete-account.html">halaman penghapusan</a>): Game akan dimulai ulang dari awal dan menanyakan tahun lahir kembali (jika pencadangan otomatis Android aktif, Anda juga dapat menghapus data Game di pengaturan Android).</p>
 
-  <p>Di Android, Game juga membaca <strong>sinyal usia Google Play</strong> (wajib di California dan Brasil mulai Januari 2027, serta di negara bagian AS lainnya). Jika Google Play menunjukkan bahwa pengguna masih di bawah umur, atau memiliki akun yang diawasi dengan Family Link, Game memperlakukannya sebagai anak di bawah umur meskipun tahun lahirnya menunjukkan hal lain. Pembelian dari akun yang diawasi menunggu persetujuan orang tua di Google Play: Game menampilkan "Pembelian ditunda" dan hanya memberikannya jika disetujui. Sinyal tetap berada di ponsel dan tidak digunakan untuk hal lain.</p>
+  <p>Di versi Google Play, Game juga membaca <strong>sinyal usia Google Play</strong> (wajib di California dan Brasil mulai Januari 2027, serta di negara bagian AS lainnya). Jika Google Play menunjukkan bahwa pengguna masih di bawah umur, atau memiliki akun yang diawasi dengan Family Link, Game memperlakukannya sebagai anak di bawah umur meskipun tahun lahirnya menunjukkan hal lain. Pembelian dari akun yang diawasi menunggu persetujuan orang tua di Google Play: Game menampilkan "Pembelian ditunda" dan hanya memberikannya jika disetujui. Sinyal tetap berada di ponsel dan tidak digunakan untuk hal lain.</p>
 
   <h2>2. Data apa yang disimpan dari anak di bawah umur</h2>
   <p>Hanya data yang diperlukan agar Game berfungsi: pengenal anonim dan progres permainan (level, bintang, peningkatan, pencapaian, pengaturan, bahasa, dan tahun lahir). Data disimpan di ponsel dan, saat terhubung ke internet, salinan cadangan disimpan di server Game (Unity Gaming Services) agar progres tidak hilang saat berganti ponsel. Data tidak digunakan untuk iklan, tidak dijual, dan tidak dibagikan untuk membuat profil.</p>
   <p>Agar progres tidak hilang saat berganti ponsel, pemain dapat membuat <strong>kode pemulihan</strong> (<strong>Pengaturan → Cadangan</strong>). Fitur ini tidak meminta email, nama, atau data pribadi apa pun: Game membuat nama pengguna dan kata sandi acak yang hanya berfungsi untuk masuk ke simpanan tersebut. Kami menyarankan orang dewasa menyimpannya dengan aman, karena siapa pun yang memiliki kode tersebut dapat mengakses akun Game; kami tidak akan pernah memintanya melalui pesan atau email. Selain itu, jika pencadangan Android aktif di ponsel, Google dapat menyimpan data Game ke akun Google perangkat dan memulihkannya saat dipasang ulang; hal ini dikelola melalui pengaturan pencadangan ponsel.</p>
 
   <h2>3. Iklan</h2>
-  <p>Game ini hanya memiliki iklan berhadiah (rewarded ads): iklan hanya muncul jika pemain menekan tombol untuk menontonnya demi mendapatkan hadiah di dalam game. Iklan tidak pernah mengganggu permainan secara tiba-tiba. Untuk anak di bawah umur dan siapa pun yang tidak menyebutkan usianya, iklan Google AdMob diminta dengan <strong>tanda ditujukan untuk anak-anak</strong>, <strong>tidak dipersonalisasi</strong>, dan dengan konten yang <strong>sesuai untuk semua umur</strong>.</p>
+  <p>Game ini hanya memiliki iklan berhadiah (rewarded ads): iklan hanya muncul jika pemain menekan tombol untuk menontonnya demi mendapatkan hadiah di dalam game. Iklan tidak pernah mengganggu permainan secara tiba-tiba. Untuk anak di bawah umur dan siapa pun yang tidak menyebutkan usianya, iklan Google AdMob (di Google Play) dan Huawei Petal Ads (di Huawei AppGallery) diminta dengan <strong>tanda ditujukan untuk anak-anak</strong>, <strong>tidak dipersonalisasi</strong>, dan dengan konten yang <strong>sesuai untuk semua umur</strong>.</p>
 
   <h2>4. Pembelian</h2>
-  <p>Pembelian yang tersedia adalah empat menara premium (pembayaran satu kali dan permanen) serta satu paket habis pakai opsional berisi bantuan kotak P3K (Paket Klinis), selalu dengan isi yang pasti, tanpa unsur acak, dan harga terlihat sebelum membayar. Baik bantuan kotak P3K maupun konten lainnya juga bisa diperoleh dengan bermain, kecuali empat menara premium tersebut, dan mata uang Game (DNA) selalu gratis. Pembelian diproses melalui Google Play, yang memungkinkan Anda mengendalikannya:</p>
+  <p>Pembelian yang tersedia adalah empat menara premium (pembayaran satu kali dan permanen) serta satu paket habis pakai opsional berisi bantuan kotak P3K (Paket Klinis), selalu dengan isi yang pasti, tanpa unsur acak, dan harga terlihat sebelum membayar. Baik bantuan kotak P3K maupun konten lainnya juga bisa diperoleh dengan bermain, kecuali empat menara premium tersebut, dan mata uang Game (DNA) selalu gratis. Pembelian diproses melalui Google Play atau Huawei AppGallery (HUAWEI ID), yang memungkinkan Anda mengendalikannya:</p>
   <ul>
     <li>Di aplikasi Google Play: <strong>Setelan → Autentikasi → Wajibkan autentikasi untuk pembelian</strong>, agar setiap pembelian meminta kata sandi atau sidik jari.</li>
     <li>Dengan <a href="https://families.google/familylink/" target="_blank" rel="noopener">Google Family Link</a>, untuk menyetujui pembelian dan unduhan anak Anda.</li>
+    <li>Di perangkat Huawei (AppGallery / HUAWEI ID): aktifkan kata sandi atau verifikasi biometrik pembayaran di <strong>HUAWEI ID → Pembayaran dan pembelian</strong> (serta kontrol orang tua perangkat).</li>
   </ul>
-  <p>Jika anak di bawah umur melakukan pembelian tanpa izin, Anda dapat mengajukan pengembalian dana sesuai <a href="https://support.google.com/googleplay/answer/2479637?hl=id" target="_blank" rel="noopener">kebijakan pengembalian dana Google Play</a>.</p>
+  <p>Jika anak di bawah umur melakukan pembelian tanpa izin, Anda dapat mengajukan pengembalian dana sesuai <a href="https://support.google.com/googleplay/answer/2479637?hl=id" target="_blank" rel="noopener">kebijakan pengembalian dana Google Play</a> atau kebijakan pengembalian dana Huawei AppGallery, sesuai toko yang digunakan.</p>
 
   <h2>5. Google Play Games khusus dewasa</h2>
-  <p>Google Play Games (pencapaian dan penyimpanan cloud di akun Google) tidak disetujui untuk anak-anak. Oleh karena itu, Game hanya menawarkannya kepada pemain yang memasukkan tahun lahir yang memastikan usianya di atas 18 tahun; bagi lainnya, layanan ini bahkan tidak diaktifkan. Pencapaian di dalam Game tetap tersedia untuk semua pemain.</p>
+  <p>Google Play Games (pencapaian dan penyimpanan cloud di akun Google) hanya tersedia pada versi Google Play (tidak ada di Huawei AppGallery) dan tidak disetujui untuk anak-anak. Oleh karena itu, Game hanya menawarkannya kepada pemain yang memasukkan tahun lahir yang memastikan usianya di atas 18 tahun; bagi lainnya, layanan ini bahkan tidak diaktifkan. Pencapaian di dalam Game tetap tersedia untuk semua pemain.</p>
 
   <h2>6. Konten edukasi</h2>
   <p>Game ini menjelaskan secara sederhana bagaimana tubuh melindungi diri dari infeksi. Kami menyusunnya dengan hati-hati, tetapi ini tetaplah sebuah game: bukan nasihat medis dan tidak menggantikan konsultasi dengan tenaga kesehatan profesional.</p>
